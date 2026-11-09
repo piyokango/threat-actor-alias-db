@@ -1,0 +1,186 @@
+{
+  "actor": {
+    "actor_id": "misp-4125764c-ec9a-4a11-88c3-140d8b6e2810",
+    "canonical_name": "Vapor Panda",
+    "confidence": "source-provided",
+    "merged_actor_ids": [
+      "misp-4125764c-ec9a-4a11-88c3-140d8b6e2810"
+    ],
+    "misp_uuid": "4125764c-ec9a-4a11-88c3-140d8b6e2810",
+    "mitre_id": null,
+    "names": [
+      {
+        "compact_normalized_name": "vaporpanda",
+        "confidence": "source-provided",
+        "display_group_key": "vaporpanda",
+        "name": "Vapor Panda",
+        "name_type": "canonical",
+        "name_types": [
+          "canonical"
+        ],
+        "naming_org": "MISP Galaxy",
+        "normalized_name": "vapor panda",
+        "source_id": "misp-galaxy",
+        "source_urls": [
+          "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
+          "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "canonical"
+            ],
+            "naming_org": "MISP Galaxy",
+            "source_ids": [
+              "misp-galaxy"
+            ],
+            "source_relations": [],
+            "source_urls": [
+              "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
+              "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign"
+            ]
+          }
+        ],
+        "variants": [
+          "Vapor Panda"
+        ]
+      },
+      {
+        "compact_normalized_name": "vexatioustemper",
+        "confidence": "source-provided",
+        "display_group_key": "vexatioustemper",
+        "name": "VexatiousTemper",
+        "name_type": "alias",
+        "name_types": [
+          "alias"
+        ],
+        "naming_org": "MISP Galaxy",
+        "normalized_name": "vexatioustemper",
+        "source_id": "misp-galaxy",
+        "source_urls": [
+          "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
+          "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "alias"
+            ],
+            "naming_org": "MISP Galaxy",
+            "source_ids": [
+              "misp-galaxy"
+            ],
+            "source_relations": [],
+            "source_urls": [
+              "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
+              "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign"
+            ]
+          }
+        ],
+        "variants": [
+          "VexatiousTemper"
+        ]
+      }
+    ],
+    "naming_sources": [
+      "MISP Galaxy"
+    ],
+    "observed_techniques": {
+      "items": [],
+      "tactic_groups": [],
+      "tactics": [],
+      "total": 0
+    },
+    "overview": {
+      "generated": false,
+      "sources": [
+        {
+          "source_id": "misp-galaxy",
+          "source_name": "MISP Galaxy",
+          "source_urls": [
+            "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+          ]
+        }
+      ],
+      "text": "China-nexus targeted intrusion adversary tracked by CrowdStrike, formerly tracked as VexatiousTemper, active since at least 2021 against government, think tank, energy and extractive organisations across Europe, North America, Oceania and the UK. From 17 October 2026 CrowdStrike observed it run the agentic AI framework ARTEX, mainly with DeepSeek plus a second commercial LLM, from a single controller against more than 200 organisations in at least 14 countries, including foreign ministries in Latin America, Europe, Asia and the Middle East, US pharmaceutical, semiconductor, defense and nuclear organisations, and telecommunications providers. A human operator steered the agents in Chinese,..."
+    },
+    "primary_source": "misp-galaxy",
+    "recent_activity": [],
+    "references": [
+      {
+        "actor_id": "misp-4125764c-ec9a-4a11-88c3-140d8b6e2810",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html"
+      },
+      {
+        "actor_id": "misp-4125764c-ec9a-4a11-88c3-140d8b6e2810",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign"
+      }
+    ],
+    "reported_attribution": {
+      "classifications": [],
+      "countries": [
+        {
+          "country_code": null,
+          "display_value": "CN",
+          "flag": null,
+          "sources": [
+            {
+              "confidence": "source-provided",
+              "source_id": "misp-galaxy",
+              "source_name": "MISP Galaxy",
+              "source_urls": [
+                "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+              ],
+              "types": [
+                "country"
+              ]
+            }
+          ],
+          "type": "country",
+          "value": "CN"
+        }
+      ],
+      "items": [
+        {
+          "country_code": null,
+          "display_value": "CN",
+          "flag": null,
+          "sources": [
+            {
+              "confidence": "source-provided",
+              "source_id": "misp-galaxy",
+              "source_name": "MISP Galaxy",
+              "source_urls": [
+                "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+              ],
+              "types": [
+                "country"
+              ]
+            }
+          ],
+          "type": "country",
+          "value": "CN"
+        }
+      ]
+    },
+    "search_names": [
+      "Vapor Panda",
+      "VexatiousTemper"
+    ],
+    "source_ids": [
+      "external-reference",
+      "misp-galaxy"
+    ],
+    "status": "active",
+    "updated_at": "2026-11-09"
+  },
+  "generated_at": "2026-11-09T10:35:03Z"
+}

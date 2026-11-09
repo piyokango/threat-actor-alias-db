@@ -1,14 +1,14 @@
 # Threat Actor Alias DB update report
 
-Generated: 2026-11-02 10:14:52 UTC
+Generated: 2026-11-09 10:35:05 UTC
 
 ## Summary
 
-- Actors: 1104
-- Names: 3592
-- References: 4545
-- Descriptions: 1236
-- Attribution rows: 557
+- Actors: 1107
+- Names: 3596
+- References: 4549
+- Descriptions: 1239
+- Attribution rows: 558
 - Technique links: 4815
 - Review candidates: 83
 - Duplicate canonical groups merged: 0
@@ -16,7 +16,7 @@ Generated: 2026-11-02 10:14:52 UTC
 ## Actors by source
 
 - microsoft-threat-actor-naming: 92
-- misp-galaxy: 1078
+- misp-galaxy: 1081
 - mitre-attack: 178
 
 ## Duplicate actor groups merged

@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-11-02 10:14:47 UTC
+Generated: 2026-11-09 10:35:01 UTC
 
 ## Summary
 
-- Auto candidates: 425
+- Auto candidates: 445
 - Published items: 0
 - Rejected items: 0
 
@@ -175,6 +175,12 @@ Generated: 2026-11-02 10:14:47 UTC
 
 ### APT29
 
+- **2026-11-04 / The Hacker News**
+  - Title: APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits
+  - URL: https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html
+  - Matched names: APT29
+  - Summary: The Russia-linked threat actor known as APT29 is presumed to be behind a large-scale watering hole campaign targeting iOS and Android users through compromised websites, fake domains, and a supply chain attack involving a Ukrainian web analytics serv
+
 - **2026-08-01 / The Hacker News**
   - Title: Hijacked Hotel Wi-Fi Pushes Fake Updates to Deliver Surveillance Malware
   - URL: https://thehackernews.com/2026/08/hijacked-hotel-wi-fi-pushes-fake.html
@@ -224,6 +230,24 @@ Generated: 2026-11-02 10:14:47 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-11-09 / The Hacker News**
+  - Title: Former OpenAI Engineer Pleads Not Guilty to Planting Covert Device in Executive Meeting Room
+  - URL: https://thehackernews.com/2026/11/former-openai-engineer-pleads-not.html
+  - Matched names: LEAD
+  - Summary: The OpenAI engineer who was arrested and charged last month for planting a covert audio recording device in the company's office has pleaded not guilty. According to reports from Bloomberg and CNBC, Saudi national Abdulrahman Alfozan made an appearan
+
+- **2026-11-06 / The Record**
+  - Title: FBI agent pleads guilty to stealing $2.4 million in crypto from nation-state hackers
+  - URL: https://therecord.media/fbi-agent-pleads-guilty-to-stealing-from-nation-state-hackers
+  - Matched names: LEAD
+  - Summary: Patrick Steven Yaroch, 37, is facing up to 20 years in prison on wire fraud and money laundering charges after admitting to using his position on an FBI investigative squad to steal more than $2.4 million in cryptocurrency to cover his debts.
+
+- **2026-11-03 / Microsoft Security Blog**
+  - Title: Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/03/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-ai-agent-management-platforms
+  - Matched names: LEAD
+  - Summary: Read why Gartner named Microsoft a Leader in the inaugural 2026 Magic Quadrant for AI Agent Management Platforms. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for AI Agent Management Platforms appeared first on Microsoft Sec
 
 - **2026-10-31 / BleepingComputer**
   - Title: Northflank security breach leads to abuse of customers' AI API keys
@@ -693,6 +717,30 @@ Generated: 2026-11-02 10:14:47 UTC
 
 ### BRONZE BUTLER
 
+- **2026-11-05 / The Hacker News**
+  - Title: Is Your Exposure Management Platform Leaving You Exposed? Five Tests to Find Out
+  - URL: https://thehackernews.com/2026/11/is-your-exposure-management-platform.html
+  - Matched names: Tick
+  - Summary: A critical finding can move through several security tools and still leave the organization exposed.&nbsp; The vulnerability has a severity score, and a ticket has reached the queue. Progress then depends on information the finding may lack: who owns
+
+- **2026-11-04 / The Hacker News**
+  - Title: APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits
+  - URL: https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html
+  - Matched names: Nian
+  - Summary: The Russia-linked threat actor known as APT29 is presumed to be behind a large-scale watering hole campaign targeting iOS and Android users through compromised websites, fake domains, and a supply chain attack involving a Ukrainian web analytics serv
+
+- **2026-11-03 / ESET WeLiveSecurity**
+  - Title: Gorbag: Orcs at the border harvesting intelligence from Ukraine
+  - URL: https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine
+  - Matched names: Nian
+  - Summary: ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line
+
+- **2026-11-03 / The Hacker News**
+  - Title: Russia-Aligned Gorbag Hackers Exploit WinRAR Flaw to Deploy Data-Stealing Malware
+  - URL: https://thehackernews.com/2026/11/russia-aligned-gorbag-hackers-exploit.html
+  - Matched names: Nian
+  - Summary: A Russia-aligned threat actor known as Gorbag has been observed using simple information stealer malware in attacks targeting Ukrainian organizations. "Active since at least February 2025, the group has focused exclusively on Ukrainian targets, with 
+
 - **2026-10-30 / The Hacker News**
   - Title: Why Urgent Security Fixes Aren't Fixed. Observe, Prove, Act, Confirm Gets Them Moving
   - URL: https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html
@@ -926,6 +974,12 @@ Generated: 2026-11-02 10:14:47 UTC
   - Summary: Candiru, an Israeli maker of spyware sold to governments, infected devices at the news network Al Jazeera through ordinary online ads, in attacks that needed no click or other action from the user, researchers at&nbsp;the Citizen Lab&nbsp;said Thursd
 
 ### Careto
+
+- **2026-11-06 / BleepingComputer**
+  - Title: MetaMask says recent attack didn't affect wallet infrastructure
+  - URL: https://www.bleepingcomputer.com/news/security/metamask-says-recent-attack-didnt-affect-wallet-infrastructure
+  - Matched names: Mask
+  - Summary: Cryptocurrency wallet provider MetaMask said a recent security incident has not affected MetaMask wallets or its wallet infrastructure. [...]
 
 - **2026-10-07 / ESET WeLiveSecurity**
   - Title: Inside a brand deal scam targeting YouTube creators
@@ -1541,6 +1595,12 @@ Generated: 2026-11-02 10:14:47 UTC
 
 ### Putter Panda
 
+- **2026-11-04 / The Hacker News**
+  - Title: APT29-Linked Hackers Hijack Web Analytics Script to Deliver iOS and Android Exploits
+  - URL: https://thehackernews.com/2026/11/apt29-linked-hackers-hijack-web.html
+  - Matched names: APT2
+  - Summary: The Russia-linked threat actor known as APT29 is presumed to be behind a large-scale watering hole campaign targeting iOS and Android users through compromised websites, fake domains, and a supply chain attack involving a Ukrainian web analytics serv
+
 - **2026-10-23 / SecurityWeek**
   - Title: In Other News: Tor Exit Relays Hijacked, Banks Spot Rogue AI Agents, Self-Rebuilding macOS Ransomware
   - URL: https://www.securityweek.com/in-other-news-tor-exit-relays-hijacked-banks-spot-rogue-ai-agents-self-rebuilding-macos-ransomware
@@ -1927,6 +1987,12 @@ Generated: 2026-11-02 10:14:47 UTC
 
 ### Sima
 
+- **2026-11-03 / The Hacker News**
+  - Title: Attackers Exploit Critical Siemens IoT2050 Flaw to Plant Remote Command Backdoors
+  - URL: https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html
+  - Matched names: Sima
+  - Summary: A maximum-severity security flaw impacting Siemens SIMATIC IoT2050 Advanced devices has come under active exploitation, VulnCheck has revealed. The vulnerability, tracked as CVE-2026-58115 (CVSS score: 10.0), is a case of missing authentication for a
+
 - **2026-09-29 / The Hacker News**
   - Title: 101 Malicious npm Packages Add Developers' WhatsApp Accounts to Groups Without Consent
   - URL: https://thehackernews.com/2026/09/101-malicious-npm-packages-add.html
@@ -2052,6 +2118,12 @@ Generated: 2026-11-02 10:14:47 UTC
   - Summary: The threat actor known as ToddyCat has been attributed to a new malware called Umbrij that's designed to gain surreptitious access to a victim's email correspondence via the Google API. "In this campaign, the attackers focused their attention on corp
 
 ### Tonto Team
+
+- **2026-11-05 / Microsoft Security Blog**
+  - Title: Email threat landscape: Q3 2026 trends and insights
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/05/email-threat-landscape-q3-2026-trends-and-insights
+  - Matched names: Sharp-R
+  - Summary: Microsoft Threat Intelligence observed a sharp rise in email-based phishing activity at the end of Q3 2026 (July – September), even as QR code phishing declined, CAPTCHA-gated phishing recovered, and malicious messages spoofing familiar business-serv
 
 - **2026-10-08 / The Hacker News**
   - Title: Japan Sees Sharp Rise in Web Data Leaks Amid Mobile API Abuse and Metabase Attacks
@@ -2282,6 +2354,54 @@ Generated: 2026-11-02 10:14:47 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-11-08 / BleepingComputer**
+  - Title: Iris Ohyama data cloud breach exposes info of 7.7 million customers
+  - URL: https://www.bleepingcomputer.com/news/security/iris-ohyama-data-cloud-breach-exposes-info-of-77-million-customers
+  - Matched names: Thor
+  - Summary: Japanese manufacturer Iris Ohyama, the operator of the Iris Plaza shopping platform, disclosed that personal information belonging to about 7.7 million people may have been exposed after unauthorized access to a third-party cloud service the company 
+
+- **2026-11-06 / The Record**
+  - Title: Certificate authority DigiCert reports data breach involving business customer info
+  - URL: https://therecord.media/digicert-certificate-authority-reports-data-breach
+  - Matched names: Thor
+  - Summary: DigiCert explained that over the summer, an internal business system was "externally accessible when that was not intended," and someone had created an unauthorized account.
+
+- **2026-11-06 / The Hacker News**
+  - Title: Experts Demonstrate Barracuda Email Security Gateway Chain Enabling Root Access Without Login
+  - URL: https://thehackernews.com/2026/11/experts-demonstrate-barracuda-email.html
+  - Matched names: Thor
+  - Summary: Two flaws in Barracuda's Email Security Gateway, an email-filtering appliance, can be chained to run commands on it as root, its highest level of access, with no login required. The company released patches on Monday, and the security firm watchTowr 
+
+- **2026-11-06 / SecurityWeek**
+  - Title: Japan Announces Emergency Cybersecurity Package Following a Wave of Attacks
+  - URL: https://www.securityweek.com/japan-announces-emergency-cybersecurity-package-following-a-wave-of-attacks
+  - Matched names: Thor
+  - Summary: The emergency package comes after dozens of companies and government agencies were hit by unauthorized access to their systems and leaks of client data, prompting uneasiness across Japan. The post Japan Announces Emergency Cybersecurity Package Follo
+
+- **2026-11-05 / Cisco Talos**
+  - Title: Bring a tent, I've got the coffee: Lessons from it-sa
+  - URL: https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa
+  - Matched names: Thor
+  - Summary: Thorsten may have had to camp out in Nuremberg to attend it-sa, but the real story is the initiative to add a formal IT Security apprenticeship program in Germany for the thousands of young hackers ready to join our side.
+
+- **2026-11-04 / The Hacker News**
+  - Title: Russian Police Arrest 3 Suspected VasyGrek Hackers, Dismantle Criminal Infrastructure
+  - URL: https://thehackernews.com/2026/11/russian-police-arrest-3-suspected.html
+  - Matched names: Thor
+  - Summary: Russian authorities have arrested three suspected members of a threat group known as VasyGrek and dismantled its criminal infrastructure. Also known as Fluffy Wolf, the threat actor has a history of targeting Russian and international companies since
+
+- **2026-11-03 / The Hacker News**
+  - Title: Barracuda Flaws Could Be Chained to Bypass Authorization and Gain Root Access
+  - URL: https://thehackernews.com/2026/11/barracuda-flaws-could-be-chained-to.html
+  - Matched names: Thor
+  - Summary: Barracuda has disclosed details of two vulnerabilities affecting its products that, if chained together, could allow an attacker to bypass authorization controls and gain root access to a susceptible device. The vulnerabilities, a pre-authentication 
+
+- **2026-11-03 / The Hacker News**
+  - Title: Chainstack Reports Production Systems Breach Exposing Customer Data and Password Hashes
+  - URL: https://thehackernews.com/2026/11/chainstack-reports-production-systems.html
+  - Matched names: Thor
+  - Summary: Blockchain infrastructure provider Chainstack on Tuesday disclosed that it was targeted in a cyber attack that allowed an unauthorized party to gain access to some parts of its infrastructure. The incident is assessed to be part of a large-scale, art
 
 - **2026-10-31 / The Hacker News**
   - Title: Chainalysis Confirms Intrusion Into Internal Tools and Exposure of Customer Identity Data
