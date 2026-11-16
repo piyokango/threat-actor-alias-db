@@ -1,21 +1,21 @@
 # Threat Actor Alias DB update report
 
-Generated: 2026-11-09 10:35:05 UTC
+Generated: 2026-11-16 10:20:43 UTC
 
 ## Summary
 
 - Actors: 1107
-- Names: 3596
-- References: 4549
+- Names: 3601
+- References: 4553
 - Descriptions: 1239
-- Attribution rows: 558
+- Attribution rows: 560
 - Technique links: 4815
-- Review candidates: 83
+- Review candidates: 85
 - Duplicate canonical groups merged: 0
 
 ## Actors by source
 
-- microsoft-threat-actor-naming: 92
+- microsoft-threat-actor-naming: 94
 - misp-galaxy: 1081
 - mitre-attack: 178
 
@@ -78,6 +78,7 @@ Generated: 2026-11-09 10:35:05 UTC
 - (no name): no unique existing actor match (mitre-g0143, mitre-g1006)
 - (no name): no unique existing actor match (mitre-g0009, mitre-g0073)
 - (no name): no unique existing actor match (misp-1a2592a3-eab7-417c-bf2d-9c0558c2b3e7, mitre-g0027)
+- (no name): no unique existing actor match (mitre-g0032, mitre-g1049)
 - (no name): no unique existing actor match 
 - (no name): no unique existing actor match 
 - (no name): no unique existing actor match 
@@ -103,6 +104,7 @@ Generated: 2026-11-09 10:35:05 UTC
 - (no name): no unique existing actor match (misp-b7e897da-108b-4f5b-b32b-3fd9375cc55e, misp-d8e1762a-0063-48c2-9ea1-8d176d14b70f, mitre-g0032, mitre-g0082)
 - (no name): no unique existing actor match 
 - (no name): no unique existing actor match (mitre-g1012, mitre-g1059)
+- (no name): no unique existing actor match 
 - (no name): no unique existing actor match 
 - (no name): no unique existing actor match 
 - (no name): no unique existing actor match 

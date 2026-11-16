@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-11-09 10:35:01 UTC
+Generated: 2026-11-16 10:20:40 UTC
 
 ## Summary
 
-- Auto candidates: 445
+- Auto candidates: 462
 - Published items: 0
 - Rejected items: 0
 
@@ -36,6 +36,14 @@ Generated: 2026-11-09 10:35:01 UTC
   - URL: https://thehackernews.com/2026/07/devman-raas-portal-centralizes-payload.html
   - Matched names: Mantis
   - Summary: The operators of the DevMan ransomware-as-a-service (RaaS) scheme are maintaining a dedicated web platform that offers affiliates the ability to build payloads, oversee earnings, and manage various aspects related to victims. Swiss cybersecurity comp
+
+### APT-C-36
+
+- **2026-11-10 / The Hacker News**
+  - Title: Blind Eagle Uses Fake Court Notices to Deliver Remote Access Trojan Across Latin America
+  - URL: https://thehackernews.com/2026/11/blind-eagle-uses-fake-court-notices-to.html
+  - Matched names: Blind Eagle
+  - Summary: The threat actor known as Blind Eagle has resurfaced with a new campaign targeting organizations in Latin America through judicial and administrative-themed phishing lures to deliver a remote access trojan (RAT) that shares its lineage with AsyncRAT 
 
 ### APT18
 
@@ -230,6 +238,24 @@ Generated: 2026-11-09 10:35:01 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-11-13 / BleepingComputer**
+  - Title: How one AI agent exposed five critical enterprise security gaps
+  - URL: https://www.bleepingcomputer.com/news/security/how-one-ai-agent-exposed-five-critical-enterprise-security-gaps
+  - Matched names: LEAD
+  - Summary: An AI agent built to automate invoice processing could be manipulated into changing vendor bank details through a malicious email, without triggering traditional security alerts. Token Security examines five critical AI agent security gaps and shares
+
+- **2026-11-13 / The Hacker News**
+  - Title: When an AI Agent Goes Wrong, Can You Stop It?
+  - URL: https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html
+  - Matched names: LEAD
+  - Summary: Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export records to an unfamiliar destination. The agent can make the request because its identity has access to the
+
+- **2026-11-12 / The Hacker News**
+  - Title: Citrix Patches 12 NetScaler and Secure Access Client Flaws, Including Authentication Bypass
+  - URL: https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html
+  - Matched names: LEAD
+  - Summary: Citrix has released patches for multiple critical security flaws impacting NetScaler ADC, Citrix NetScaler Gateway, and NetScaler Console that could lead to denial-of-service (DoS) or an authentication bypass. The critical vulnerabilities that impact
 
 - **2026-11-09 / The Hacker News**
   - Title: Former OpenAI Engineer Pleads Not Guilty to Planting Covert Device in Executive Meeting Room
@@ -717,6 +743,12 @@ Generated: 2026-11-09 10:35:01 UTC
 
 ### BRONZE BUTLER
 
+- **2026-11-13 / The Hacker News**
+  - Title: When an AI Agent Goes Wrong, Can You Stop It?
+  - URL: https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html
+  - Matched names: Tick
+  - Summary: Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export records to an unfamiliar destination. The agent can make the request because its identity has access to the
+
 - **2026-11-05 / The Hacker News**
   - Title: Is Your Exposure Management Platform Leaving You Exposed? Five Tests to Find Out
   - URL: https://thehackernews.com/2026/11/is-your-exposure-management-platform.html
@@ -1031,6 +1063,12 @@ Generated: 2026-11-09 10:35:01 UTC
 
 ### Cleaver
 
+- **2026-11-11 / The Hacker News**
+  - Title: AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets
+  - URL: https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html
+  - Matched names: Alibaba
+  - Summary: Cybersecurity researchers have disclosed details of a campaign in which an emerging agentic penetration testing platform called AntiFox has been used to steal Amazon Web Services (AWS) credentials and pivot laterally into compromised environments. "I
+
 - **2026-09-11 / The Hacker News**
   - Title: Anthropic Says Seven China-Based AI Labs Ran Industrial-Scale Claude Distillation Attacks
   - URL: https://thehackernews.com/2026/09/anthropic-says-seven-china-based-ai.html
@@ -1174,6 +1212,12 @@ Generated: 2026-11-09 10:35:01 UTC
   - Summary: Storm-2570 is a ransomware affiliate that uses consistent post-compromise tools and techniques across deployments involving Qilin, DragonForce, Anubis, and BERT ransomware, and provides guidance to help defenders detect and disrupt this activity befo
 
 ### Dragonfly
+
+- **2026-11-13 / The Hacker News**
+  - Title: Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins
+  - URL: https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html
+  - Matched names: CASTLE
+  - Summary: An international police operation took down servers behind Gootloader, CastleRAT and StealC this week. Criminals used the three malware tools to gain access to computers, steal passwords, and launch ransomware attacks. Police also seized about 6.4 mi
 
 - **2026-10-21 / The Hacker News**
   - Title: China-Aligned Bronze Sandcastle Abuses Sandboxie DLL Sideloading to Deploy Backdoors
@@ -1490,6 +1534,12 @@ Generated: 2026-11-09 10:35:01 UTC
   - Summary: A previously unreported cyber espionage operation dubbed SilkParasite has been observed targeting government bodies in Central Asia. The intrusion set makes use of seven remote access tool (RAT) families, five of which have never been previously docu
 
 ### Play
+
+- **2026-11-14 / SecurityWeek**
+  - Title: Is AI Making Us Worse at Cybersecurity?
+  - URL: https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity
+  - Matched names: Play
+  - Summary: Overreliance on AI could erode the creativity, clear communication, and critical thinking security teams need when there’s no playbook. The post Is AI Making Us Worse at Cybersecurity? appeared first on SecurityWeek .
 
 - **2026-10-23 / The Record**
   - Title: Reports of PHP bug exploitation attempts grow as experts downplay viability of exploits
@@ -2179,6 +2229,12 @@ Generated: 2026-11-09 10:35:01 UTC
 
 ### Turla
 
+- **2026-11-10 / ESET WeLiveSecurity**
+  - Title: Exchange for breakfast: Turla’s Cereal tricks are not for kids
+  - URL: https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids
+  - Matched names: Turla
+  - Summary: ESET Research describes Turla’s Cereal toolset, featuring a novel Exchange email collection module, a unique C&C mechanism, and sophisticated .NET execution tricks
+
 - **2026-07-03 / The Hacker News**
   - Title: Armored Likho Targets Government Agencies, Power Sector with BusySnake Stealer
   - URL: https://thehackernews.com/2026/07/armored-likho-targets-government.html
@@ -2354,6 +2410,54 @@ Generated: 2026-11-09 10:35:01 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-11-15 / The Hacker News**
+  - Title: Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent
+  - URL: https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html
+  - Matched names: Thor
+  - Summary: Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post. The Garante, Italy's data protection authority, found that the feature was enabled by def
+
+- **2026-11-14 / SecurityWeek**
+  - Title: Meta Fined $887 Million in Italy Over Android Gallery Photos and Videos on Facebook
+  - URL: https://www.securityweek.com/meta-fined-887-million-in-italy-over-android-gallery-photos-and-videos-on-facebook
+  - Matched names: Thor
+  - Summary: The directive protects smartphones as part of a person’s private sphere and requires “free and informed consent” for such access, the authority said. The post Meta Fined $887 Million in Italy Over Android Gallery Photos and Videos on Facebook appeare
+
+- **2026-11-13 / BleepingComputer**
+  - Title: Police arrest 354 suspects in dark web cybercrime crackdown
+  - URL: https://www.bleepingcomputer.com/news/security/police-arrest-354-vendors-buyers-in-global-cybercrime-crackdown
+  - Matched names: Thor
+  - Summary: Authorities arrested 354 suspects in a joint international operation targeting vendors and buyers on the Archetyp, Nemesis, Tor2Door, Bohemia, and Kingdom dark web marketplaces. [...]
+
+- **2026-11-13 / Microsoft Security Blog**
+  - Title: SCKit abuses ScreenConnect to deploy remote access and target technician sessions
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions
+  - Matched names: Thor
+  - Summary: SCKit abuses ScreenConnect to deploy unauthorized remote access and target technicians. Explore the attack chain, mitigations, and Microsoft Defender XDR hunting. The post SCKit abuses ScreenConnect to deploy remote access and target technician sessi
+
+- **2026-11-12 / The Hacker News**
+  - Title: ScreenConnect Attacks Target at Least 288 Endpoints Across 48 Organizations With Rogue Clients
+  - URL: https://thehackernews.com/2026/11/screenconnect-attacks-target-at-least.html
+  - Matched names: Thor
+  - Summary: ConnectWise has taken the precautionary step of disabling five third-party extensions in partner environments following reports of unauthorized access. In an advisory posted on its site, the company said there is no evidence that the incident involve
+
+- **2026-11-11 / The Hacker News**
+  - Title: Railway Says Stolen Customer AI Keys Led to $740,000 in Estimated Unauthorized Usage Charges
+  - URL: https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html
+  - Matched names: Thor
+  - Summary: AI provider keys that customers stored on Railway were stolen in an October breach and used to commit an estimated $740,000 in unauthorized spending, the platform-as-a-service provider said yesterday. It has promised to pay those charges itself when 
+
+- **2026-11-11 / The Hacker News**
+  - Title: eMudhra Revokes 8 More CAs It Previously Declared Unaffected by Key Compromise
+  - URL: https://thehackernews.com/2026/11/emudhra-revokes-8-more-cas-it.html
+  - Matched names: Thor
+  - Summary: The in-house Python script behind eMudhra's October key compromise has now cost the company 8 more of its intermediate certificate authorities (CAs), even though it did not weaken their keys. Each intermediate CA has its own private key, which the co
+
+- **2026-11-10 / The Hacker News**
+  - Title: Fireworks AI Confirms Wider Breach Affecting Customer Datasets, Model Weights and Notion AI Chats
+  - URL: https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html
+  - Matched names: Thor
+  - Summary: Fireworks AI disclosed on Monday that its investigation into a security incident first reported early last month&nbsp; uncovered further malicious activity, affecting account and billing information, alongside secrets, datasets, and incomplete models
 
 - **2026-11-08 / BleepingComputer**
   - Title: Iris Ohyama data cloud breach exposes info of 7.7 million customers

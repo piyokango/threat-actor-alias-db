@@ -348,14 +348,16 @@
         "name_types": [
           "alias"
         ],
-        "naming_org": "MISP Galaxy",
+        "naming_org": "Microsoft other, MISP Galaxy",
         "normalized_name": "twisted spider",
-        "source_id": "misp-galaxy",
+        "source_id": "microsoft-threat-actor-naming,misp-galaxy",
         "source_urls": [
           "http://www.secureworks.com/research/threat-profiles/gold-village",
           "https://adversary.crowdstrike.com/adversary/twisted-spider",
           "https://analyst1.com/file-assets/RANSOM-MAFIA-ANALYSIS-OF-THE-WORLD%E2%80%99S-FIRST-RANSOMWARE-CARTEL.pdf",
           "https://cloud.google.com/blog/topics/threat-intelligence/melting-unc2198-icedid-to-ransomware-operations",
+          "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+          "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
           "https://www.crowdstrike.com/blog/double-trouble-ransomware-data-leak-extortion-part-1",
           "https://www.cysecurity.news/2023/12/twisted-spiders-dangerous-cactus.html",
           "https://www.proofpoint.com/us/threat-insight/post/ta2101-plays-government-imposter-distribute-malware-german-italian-and-us",
@@ -364,6 +366,22 @@
           "https://youtu.be/U7p0J8aMZhM?t=193"
         ],
         "sources": [
+          {
+            "name_types": [
+              "alias"
+            ],
+            "naming_org": "Microsoft other",
+            "source_ids": [
+              "microsoft-threat-actor-naming"
+            ],
+            "source_relations": [
+              "other_name"
+            ],
+            "source_urls": [
+              "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+              "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+            ]
+          },
           {
             "name_types": [
               "alias"
@@ -685,7 +703,7 @@
       "misp-galaxy"
     ],
     "status": "active",
-    "updated_at": "2026-11-09"
+    "updated_at": "2026-11-16"
   },
-  "generated_at": "2026-11-09T10:35:03Z"
+  "generated_at": "2026-11-16T10:20:41Z"
 }

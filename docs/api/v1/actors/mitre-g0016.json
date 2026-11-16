@@ -431,8 +431,8 @@
           }
         ],
         "variants": [
-          "COZY BEAR",
-          "Cozy Bear"
+          "Cozy Bear",
+          "COZY BEAR"
         ]
       },
       {
@@ -478,15 +478,17 @@
         "name_types": [
           "alias"
         ],
-        "naming_org": "MISP Galaxy, MITRE ATT&CK",
+        "naming_org": "Microsoft other, MISP Galaxy, MITRE ATT&CK",
         "normalized_name": "dark halo",
-        "source_id": "misp-galaxy,mitre-attack",
+        "source_id": "microsoft-threat-actor-naming,misp-galaxy,mitre-attack",
         "source_urls": [
           "https://attack.mitre.org/groups/G0016",
           "https://github.com/fireeye/sunburst_countermeasures",
+          "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
           "https://medium.com/mitre-attack/identifying-unc2452-related-techniques-9f7b6c7f3714",
           "https://news.sophos.com/en-us/2020/12/21/how-sunburst-malware-does-defense-evasion",
           "https://pastebin.com/6EDgCKxd",
+          "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
           "https://unit42.paloaltonetworks.com/atoms/solarphoenix",
           "https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html",
           "https://www.fireeye.com/blog/threat-research/2021/03/sunshuttle-second-stage-backdoor-targeting-us-based-entity.html",
@@ -496,6 +498,22 @@
           "https://www.microsoft.com/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware"
         ],
         "sources": [
+          {
+            "name_types": [
+              "alias"
+            ],
+            "naming_org": "Microsoft other",
+            "source_ids": [
+              "microsoft-threat-actor-naming"
+            ],
+            "source_relations": [
+              "other_name"
+            ],
+            "source_urls": [
+              "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+              "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+            ]
+          },
           {
             "name_types": [
               "alias"
@@ -1508,9 +1526,9 @@
         "name_types": [
           "alias"
         ],
-        "naming_org": "MISP Galaxy, MITRE ATT&CK",
+        "naming_org": "Microsoft other, MISP Galaxy, MITRE ATT&CK",
         "normalized_name": "the dukes",
-        "source_id": "misp-galaxy,mitre-attack",
+        "source_id": "microsoft-threat-actor-naming,misp-galaxy,mitre-attack",
         "source_urls": [
           "https://attack.mitre.org/groups/G0016",
           "https://cip.gov.ua/services/cm/api/attachment/download?id=60068",
@@ -1518,7 +1536,9 @@
           "https://cloudblogs.microsoft.com/microsoftsecure/2018/12/03/analysis-of-cyberattack-on-u-s-think-tanks-non-profits-public-sector-by-unidentified-attackers",
           "https://go.recordedfuture.com/hubfs/reports/cta-2023-0127.pdf",
           "https://labsblog.f-secure.com/2015/09/17/the-dukes-7-years-of-russian-cyber-espionage",
+          "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
           "https://pylos.co/2018/11/18/cozybear-in-from-the-cold",
+          "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json",
           "https://unit42.paloaltonetworks.com/atoms/cloaked-ursa",
           "https://www.cfr.org/interactive/cyber-operations/dukes",
           "https://www.fireeye.com/blog/threat-research/2017/03/dissecting_one_ofap.html",
@@ -1527,6 +1547,22 @@
           "https://www2.fireeye.com/rs/848-DID-242/images/rpt-apt29-hammertoss.pdf"
         ],
         "sources": [
+          {
+            "name_types": [
+              "alias"
+            ],
+            "naming_org": "Microsoft other",
+            "source_ids": [
+              "microsoft-threat-actor-naming"
+            ],
+            "source_relations": [
+              "other_name"
+            ],
+            "source_urls": [
+              "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+              "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+            ]
+          },
           {
             "name_types": [
               "alias"
@@ -4103,8 +4139,8 @@
       "Blue Kitsune",
       "BlueBravo",
       "Cloaked Ursa",
-      "Cozy Bear",
       "COZY BEAR",
+      "Cozy Bear",
       "CozyDuke",
       "Dark Halo",
       "DarkHalo",
@@ -4118,8 +4154,8 @@
       "ITG11",
       "Midnight Blizzard",
       "Minidionis",
-      "Nobelium",
       "NOBELIUM",
+      "Nobelium",
       "NobleBaron",
       "SeaDuke",
       "Solar Phoenix",
@@ -4139,7 +4175,7 @@
       "mitre-attack"
     ],
     "status": "active",
-    "updated_at": "2026-11-09"
+    "updated_at": "2026-11-16"
   },
-  "generated_at": "2026-11-09T10:35:03Z"
+  "generated_at": "2026-11-16T10:20:41Z"
 }

@@ -109,6 +109,44 @@
         ]
       },
       {
+        "compact_normalized_name": "storm1957",
+        "confidence": "source-provided",
+        "display_group_key": "storm1957",
+        "name": "Storm-1957",
+        "name_type": "alias",
+        "name_types": [
+          "alias"
+        ],
+        "naming_org": "Microsoft other",
+        "normalized_name": "storm 1957",
+        "source_id": "microsoft-threat-actor-naming",
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+          "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "alias"
+            ],
+            "naming_org": "Microsoft other",
+            "source_ids": [
+              "microsoft-threat-actor-naming"
+            ],
+            "source_relations": [
+              "other_name"
+            ],
+            "source_urls": [
+              "https://learn.microsoft.com/en-us/unified-secops/microsoft-threat-actor-naming",
+              "https://raw.githubusercontent.com/microsoft/mstic/master/PublicFeeds/ThreatActorNaming/MicrosoftMapping.json"
+            ]
+          }
+        ],
+        "variants": [
+          "Storm-1957"
+        ]
+      },
+      {
         "compact_normalized_name": "ta488",
         "confidence": "source-provided",
         "display_group_key": "ta488",
@@ -334,8 +372,9 @@
       ]
     },
     "search_names": [
-      "LAUNDRY BEAR",
       "Laundry Bear",
+      "LAUNDRY BEAR",
+      "Storm-1957",
       "TA488",
       "UAC-0190",
       "Void Blizzard"
@@ -346,7 +385,7 @@
       "misp-galaxy"
     ],
     "status": "active",
-    "updated_at": "2026-11-09"
+    "updated_at": "2026-11-16"
   },
-  "generated_at": "2026-11-09T10:35:03Z"
+  "generated_at": "2026-11-16T10:20:41Z"
 }
