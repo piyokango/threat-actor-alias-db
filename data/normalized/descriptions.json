@@ -81,6 +81,15 @@
     "text": "TIDRONE is an unidentified threat actor linked to Chinese-speaking groups, with a focus on military-related industry chains, particularly drone manufacturers in Taiwan. The actor employs advanced malware variants such as CXCLNT and CLNTEND, which are distributed through ERP software or remote desktops. The consistency in file compilation times and operational patterns aligns with other Chinese espionage activities, indicating a likely espionage motive."
   },
   {
+    "actor_id": "misp-023a27be-ee4e-417c-a58c-e165c4a7c647",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "CyberXero is a Russian-speaking, financially motivated IAB that conducts a global campaign against WordPress and e-commerce platforms alongside targeted reconnaissance of Ukrainian energy and utilities organizations. Its TTPs include exploiting disclosed vulnerabilities, using shared or default credentials, extracting victim databases and deploying Cobalt Strike. The actor’s infrastructure includes up to 51 specialized Claude Code agents and a PentAGI deployment connected to its Cobalt Strike Team Server. An exposed directory revealed session logs, exploitation tools and victim data, including confirmed data on more than 628,000 Ukrainian individuals."
+  },
+  {
     "actor_id": "misp-0245113e-cef3-4638-9532-3bf235b07d49",
     "source_id": "misp-galaxy",
     "source_name": "MISP Galaxy",
@@ -1161,6 +1170,15 @@
     "text": "UNK_AcademicFlare is a suspected Russia-aligned threat actor that conducts device code phishing campaigns by leveraging compromised email addresses from government and military organizations. The actor engages in rapport building through benign outreach, ultimately leading to a phishing attempt via a Cloudflare Worker URL that spoofs a OneDrive account. Targeted sectors include government, think tanks, higher education, and transportation in the U.S. and Europe, with a focus on Russia and Ukraine-themed content. Their tactics include using compromised accounts for initial contact and employing device code phishing techniques to extract credentials."
   },
   {
+    "actor_id": "misp-25c1c735-97ce-440c-9bef-e4db51bc4a62",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "SilentAir is a state-level threat actor assessed with low confidence to be aligned with China-nexus operations. It primarily targets Taiwan and launches attacks from hijacked mobile operator nodes, mostly over SS7 and sometimes Diameter. By manipulating subscriber location updates, SilentAir redirects incoming calls and SMS messages through compromised nodes for interception and harvests subscriber details. It also sends silent SMS messages, potentially to verify continued interception."
+  },
+  {
     "actor_id": "misp-261f26b7-fdb9-470f-9fd8-464d7291a1d9",
     "source_id": "misp-galaxy",
     "source_name": "MISP Galaxy",
@@ -1213,6 +1231,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "Storm-0249 is an access broker active since 2021, known for distributing BazaLoader, IcedID, Bumblebee, and Emotet malware. The actor primarily employs phishing emails to deliver malware payloads, as evidenced by a campaign involving tax-themed emails that aimed to distribute BRc4 and Latrodectus malware. Storm-0249 has facilitated initial access for other threat actors, such as Storm-0501, by leveraging compromised credentials and exploiting known vulnerabilities in public-facing servers. Microsoft has detected malicious PDF attachments associated with Storm-0249's phishing campaigns."
+  },
+  {
+    "actor_id": "misp-27396c22-9bc0-42ff-a99c-67fb882f86da",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Crafty Falcon is an AI-assisted threat actor targeting Indian fintechs, lenders, payment firms and cryptocurrency exchanges. It exploits exposed test environments and shared credentials, then moves money through victims’ payment and disbursement APIs. Its tooling includes ARTEX, PentAGI, Cairn and CyberStrikeAI, and it rotates C2 infrastructure within hours to days."
   },
   {
     "actor_id": "misp-2742b229-02f4-40d0-9b99-91844a2b030e",
@@ -1960,6 +1987,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "The Belsen Group has exploited the CVE-2022-40684 vulnerability in Fortinet devices to compromise over 15,000 FortiGate firewalls, releasing detailed configurations and plaintext VPN credentials. Their leaked data, organized by country and IP address, primarily consists of configurations from FortiOS 7.0.6 and 7.2.1, which were the last vulnerable versions before patches were issued. Security researcher Kevin Beaumont confirmed that the group leveraged this vulnerability to gain unauthorized access and warned of potential exploitation of CVE-2024-55591 by similar threat actors. Fortinet has stated that the leaked data originates from older campaigns and not from any recent incidents."
+  },
+  {
+    "actor_id": "misp-3ef79614-adde-4b87-af8f-e0c71c1ca201",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "StingyBasilisk is an unattributed espionage actor with active infrastructure since at least April 2022; its initial access vector is unknown. In February 2026, it expanded laterally using SMB and a modified Impacket atexec tool to execute commands through scheduled tasks. It maintains persistence through COM hijacking and abuse of the Windows Time service. Its custom agents relay C2 traffic through named pipes over SMB, while the Go-based HenMapCaCon.dll backdoor supports file access and exfiltration."
   },
   {
     "actor_id": "misp-3f04dbbc-69bc-409b-82a1-6135f0b6a41c",
@@ -4320,6 +4356,15 @@
     "text": "According to CrowdStrike, this actor is using TinyLoader and TinyPOS, potentially buying access through Dridex infections."
   },
   {
+    "actor_id": "misp-89eabfa6-bd41-4365-a4f3-0cd34c7ecb5c",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "PixelLeaks is a ransomware group that has claimed attacks on organizations in India, Indonesia, the USA, the UAE, and Vietnam. Named targets include PlasmaGen Biosciences, Connectwell Industries, PT Fiber Networks Indonesia, and SPI Corp / SPI Energy group. PixelLeaks also posted about Godrej & Boyce Mfg Co Ltd."
+  },
+  {
     "actor_id": "misp-89f005f9-22e9-4c50-9b48-e94c521266e5",
     "source_id": "misp-galaxy",
     "source_name": "MISP Galaxy",
@@ -4633,6 +4678,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "Building the tools for domestic surveillance"
+  },
+  {
+    "actor_id": "misp-944c3e9d-003d-43f9-bffd-f098bec755d7",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "n0n is a financially motivated data-theft and destructive-extortion group active since September 2026. It gains access through compromised credentials, including FortiGate SSL-VPN credential stuffing, and exfiltrates data before threatening publication. Its documented TTPs include deploying an AES-256-CBC locker that appends `.n0n`, deleting shadow copies and backups, and wiping free space; key reuse across builds may enable decryption. By October 19, 2026, n0n had listed 93 alleged victims, while researchers tied its exposed operator workspace to at least 23 organizations and cautioned that some claims may be inflated."
   },
   {
     "actor_id": "misp-947a450a-df6c-4c2e-807b-0da8ecea1d26",
@@ -5200,6 +5254,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "Blackjack, a threat actor linked to Ukraine's security apparatus, has targeted critical Russian entities such as ISPs, utilities, and military infrastructure. They have claimed responsibility for launching cyberattacks resulting in substantial damage and data exfiltration. The group allegedly used the Fuxnet malware to target sensor gateways connected to internet-connected sensors, impacting infrastructure monitoring systems. Blackjack has also been involved in attacks against companies like Moscollector, causing disruptions and stealing sensitive data."
+  },
+  {
+    "actor_id": "misp-a5ddcb59-6fb9-4384-b3aa-4ca5c00d78c3",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Storm-3358 is a Cambodia-based, financially motivated intrusion cluster that primarily targets financial organizations in Southeast Asia. In October 2026, it began using the ARTEX framework alongside conventional tools to scan internet-facing systems and exploit flaws including anonymous file upload and SSRF. It has deployed the WISP, VShell, and AdaptixC2 RATs for persistence and lateral movement, using utilities such as netcat and curl to download them."
   },
   {
     "actor_id": "misp-a5f64c1a-c829-4855-903d-e0ff2098b2d7",
@@ -6381,6 +6444,15 @@
     "text": "SneakyChef is a threat actor known for using the SugarGh0st RAT to target government agencies, research institutions, and organizations worldwide. They have been active since at least August 2023, with a focus on leveraging old and new command and control domains. The group has been observed using lures in the form of scanned documents related to Ministries of Foreign Affairs and embassies. Talos Intelligence assesses with medium confidence that the operators are likely Chinese-speaking based on language preferences and specific targets."
   },
   {
+    "actor_id": "misp-ce34603a-a4b9-4545-bd13-ab8964fa952b",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "DarkLunnen targeted organizations across Europe using exposed services, known vulnerabilities, and weak or stolen credentials. Its activity included network appliance exploitation, credential theft, webshell tunneling, remote access, internal reconnaissance, and lateral movement. DarkLunnen used a modified watchTowr PoC for FortiGate CVE-2024-55591 to create a backdoor super-admin account named “service”. Group-IB has not linked DarkLunnen to a known actor or established its nationality or state affiliation."
+  },
+  {
     "actor_id": "misp-ce793b99-0cf2-4148-831c-ea5f6a9e0a76",
     "source_id": "misp-galaxy",
     "source_name": "MISP Galaxy",
@@ -6424,6 +6496,24 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "GreenSpot is an APT group believed to operate from Taiwan, active since at least 2007, primarily targeting government, academic, and military entities in China through phishing campaigns. The group frequently targets 163.com, aiming to steal login credentials using deceptive domains, manipulated TLS certificates, and counterfeit interfaces. Their tactics highlight the sophistication of modern credential theft operations, necessitating detection efforts focused on irregular domain registrations and certificate anomalies."
+  },
+  {
+    "actor_id": "misp-d00d0781-5a17-4a6c-82d0-46b602f65834",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Knaithe is a Chinese-speaking operator assessed with moderate confidence to be operating from Zhuhai, China. The actor used Hermes Agent with DeepSeek, orchestrated via Telegram, for autonomous vulnerability scanning of Langflow and n8n instances. Separately, manual exploitation resulted in confirmed data exfiltration from three Citrix NetScaler targets and command execution on 11 Marimo Notebook endpoints."
+  },
+  {
+    "actor_id": "misp-d01dc4f6-36a5-42b3-9d8f-b2f313487650",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Atesh is a pro-Ukrainian hacking group that claimed to have hacked an app and compromised regional ministry channels on the MAX messenger. It posted a screenshot of a fake alert on Telegram. Russian media and regional authorities confirmed that the ministry’s services were hacked, but Atesh’s involvement has not been independently confirmed."
   },
   {
     "actor_id": "misp-d0a254d1-4277-4f80-bc32-2fdb0c387be0",
@@ -6703,6 +6793,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "Saad Tycoon is the operator and alleged developer of the Tycoon 2FA PhaaS, a phishing service that targets users for financial gain. The actor utilizes Bitcoin transactions to generate significant profits from the fraudulent service. The phishing infrastructure includes domain registration, server hosting, and possibly Cloudflare protection."
+  },
+  {
+    "actor_id": "misp-da2ef8ce-e09f-418a-bd63-483d4d8542ab",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Hitcore claimed responsibility for a breach of Ukraine’s Air Alert app that sent false air-raid alerts to users in Kyiv on November 1. A Russian-language alert warned of a possible Oreshnik missile strike and linked to Hitcore’s Telegram channel. Zelensky described it as a Russian attack in a November 2 interview."
   },
   {
     "actor_id": "misp-da581c60-7c3d-4de6-b54c-cafea1c58389",
@@ -7290,6 +7389,15 @@
     "text": "BlackLock is a ransomware group established around March 2024, operating under a RaaS model and actively recruiting affiliates. The ransomware is developed in Go, enabling cross-platform attacks on Windows, Linux, and VMware ESXi environments, and employs ChaCha20 for file encryption. BlackLock appends encryption keys and metadata to files for decryption post-ransom payment and utilizes a covert method to delete Volume Shadow Copy Service data to hinder recovery efforts. The group has been linked to operational failures due to significant OPSEC mistakes, including a breach of its leak site that exposed internal data."
   },
   {
+    "actor_id": "misp-ebd89c47-0789-4e20-8d17-30be2b85b2b8",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "SlippyNunchucks is a China-aligned APT group active since at least September 15, 2023, targeting organizations and Chinese-speaking individuals primarily in South and East Asia, with some victims in Europe. Its cyberespionage operations center on DarkVigil, a modular .NET implant with more than 20 known plugins. The group abuses Chinese applications to deploy DarkVigil, including by hijacking DNS resolution and injecting malicious configuration into Sogou Input Method’s insecure HTTP communications. ESET tracks SlippyNunchucks independently of Mustang Panda, with no known associations between the groups."
+  },
+  {
     "actor_id": "misp-ec3fda76-8c1c-4019-8109-3f92e6b15633",
     "source_id": "misp-galaxy",
     "source_name": "MISP Galaxy",
@@ -7432,6 +7540,15 @@
       "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
     ],
     "text": "ModernStealer is linked to underground posts offering sensitive military, government, nuclear, and aerospace material, with connections to a Session contact identifier and a Telegram account named Sassoon Don. Analysts identified five ModernStealer listings and eight government-related listings, including references to Pakistan’s NUST and SUPARCO, as well as US defense entities. The shared identifier suggests operational overlap with other identities, but does not confirm a direct link between them. The actor exemplifies the importance of tracking durable identifiers over forum names in threat intelligence."
+  },
+  {
+    "actor_id": "misp-f07ba380-bd12-4c44-a4b2-238db4249465",
+    "source_id": "misp-galaxy",
+    "source_name": "MISP Galaxy",
+    "source_urls": [
+      "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+    ],
+    "text": "Gorbag is a Russia-aligned threat actor active since at least February 2025 that targets Ukrainian organizations, including law enforcement, justice entities, frontline administrations, defense organizations, and a transportation hub for foreign military aid. It collects credentials, VPN configurations, documents, and .zs2 electronic signature keys in a single pass, including from mapped drives and removable media, before deleting its malware. ESET assesses that Gorbag may act as an initial access broker, passing stolen credentials to other Russia-aligned actors."
   },
   {
     "actor_id": "misp-f0a50fa0-25ca-4346-a666-390923f2c5a1",

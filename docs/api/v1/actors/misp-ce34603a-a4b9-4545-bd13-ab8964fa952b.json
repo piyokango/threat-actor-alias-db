@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "actor_id": "misp-ce34603a-a4b9-4545-bd13-ab8964fa952b",
+    "canonical_name": "DarkLunnen",
+    "confidence": "source-provided",
+    "merged_actor_ids": [
+      "misp-ce34603a-a4b9-4545-bd13-ab8964fa952b"
+    ],
+    "misp_uuid": "ce34603a-a4b9-4545-bd13-ab8964fa952b",
+    "mitre_id": null,
+    "names": [
+      {
+        "compact_normalized_name": "darklunnen",
+        "confidence": "source-provided",
+        "display_group_key": "darklunnen",
+        "name": "DarkLunnen",
+        "name_type": "canonical",
+        "name_types": [
+          "canonical"
+        ],
+        "naming_org": "MISP Galaxy",
+        "normalized_name": "darklunnen",
+        "source_id": "misp-galaxy",
+        "source_urls": [
+          "https://www.group-ib.com/blog/offensive-cyber-operations-europe"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "canonical"
+            ],
+            "naming_org": "MISP Galaxy",
+            "source_ids": [
+              "misp-galaxy"
+            ],
+            "source_relations": [],
+            "source_urls": [
+              "https://www.group-ib.com/blog/offensive-cyber-operations-europe"
+            ]
+          }
+        ],
+        "variants": [
+          "DarkLunnen"
+        ]
+      }
+    ],
+    "naming_sources": [
+      "MISP Galaxy"
+    ],
+    "observed_techniques": {
+      "items": [],
+      "tactic_groups": [],
+      "tactics": [],
+      "total": 0
+    },
+    "overview": {
+      "generated": false,
+      "sources": [
+        {
+          "source_id": "misp-galaxy",
+          "source_name": "MISP Galaxy",
+          "source_urls": [
+            "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+          ]
+        }
+      ],
+      "text": "DarkLunnen targeted organizations across Europe using exposed services, known vulnerabilities, and weak or stolen credentials. Its activity included network appliance exploitation, credential theft, webshell tunneling, remote access, internal reconnaissance, and lateral movement. DarkLunnen used a modified watchTowr PoC for FortiGate CVE-2024-55591 to create a backdoor super-admin account named “service”. Group-IB has not linked DarkLunnen to a known actor or established its nationality or state affiliation."
+    },
+    "primary_source": "misp-galaxy",
+    "recent_activity": [],
+    "references": [
+      {
+        "actor_id": "misp-ce34603a-a4b9-4545-bd13-ab8964fa952b",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://www.group-ib.com/blog/offensive-cyber-operations-europe"
+      }
+    ],
+    "reported_attribution": {
+      "classifications": [],
+      "countries": [],
+      "items": []
+    },
+    "search_names": [
+      "DarkLunnen"
+    ],
+    "source_ids": [
+      "external-reference",
+      "misp-galaxy"
+    ],
+    "status": "active",
+    "updated_at": "2026-11-23"
+  },
+  "generated_at": "2026-11-23T11:28:55Z"
+}

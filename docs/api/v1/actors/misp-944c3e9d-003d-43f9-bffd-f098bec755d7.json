@@ -1,0 +1,117 @@
+{
+  "actor": {
+    "actor_id": "misp-944c3e9d-003d-43f9-bffd-f098bec755d7",
+    "canonical_name": "n0n",
+    "confidence": "source-provided",
+    "merged_actor_ids": [
+      "misp-944c3e9d-003d-43f9-bffd-f098bec755d7"
+    ],
+    "misp_uuid": "944c3e9d-003d-43f9-bffd-f098bec755d7",
+    "mitre_id": null,
+    "names": [
+      {
+        "compact_normalized_name": "n0n",
+        "confidence": "source-provided",
+        "display_group_key": "n0n",
+        "name": "n0n",
+        "name_type": "canonical",
+        "name_types": [
+          "canonical"
+        ],
+        "naming_org": "MISP Galaxy",
+        "normalized_name": "n0n",
+        "source_id": "misp-galaxy",
+        "source_urls": [
+          "https://socradar.io/blog/dark-web-profile-n0n-ransomware",
+          "https://socradar.io/blog/n0n-group-global-ports-shipping-leak",
+          "https://socradar.io/blog/n0n-ransomware-ai-assisted-extortion"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "canonical"
+            ],
+            "naming_org": "MISP Galaxy",
+            "source_ids": [
+              "misp-galaxy"
+            ],
+            "source_relations": [],
+            "source_urls": [
+              "https://socradar.io/blog/dark-web-profile-n0n-ransomware",
+              "https://socradar.io/blog/n0n-group-global-ports-shipping-leak",
+              "https://socradar.io/blog/n0n-ransomware-ai-assisted-extortion"
+            ]
+          }
+        ],
+        "variants": [
+          "n0n"
+        ]
+      }
+    ],
+    "naming_sources": [
+      "MISP Galaxy"
+    ],
+    "observed_techniques": {
+      "items": [],
+      "tactic_groups": [],
+      "tactics": [],
+      "total": 0
+    },
+    "overview": {
+      "generated": false,
+      "sources": [
+        {
+          "source_id": "misp-galaxy",
+          "source_name": "MISP Galaxy",
+          "source_urls": [
+            "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+          ]
+        }
+      ],
+      "text": "n0n is a financially motivated data-theft and destructive-extortion group active since September 2026. It gains access through compromised credentials, including FortiGate SSL-VPN credential stuffing, and exfiltrates data before threatening publication. Its documented TTPs include deploying an AES-256-CBC locker that appends `.n0n`, deleting shadow copies and backups, and wiping free space; key reuse across builds may enable decryption. By October 19, 2026, n0n had listed 93 alleged victims, while researchers tied its exposed operator workspace to at least 23 organizations and cautioned that some claims may be inflated."
+    },
+    "primary_source": "misp-galaxy",
+    "recent_activity": [],
+    "references": [
+      {
+        "actor_id": "misp-944c3e9d-003d-43f9-bffd-f098bec755d7",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://socradar.io/blog/dark-web-profile-n0n-ransomware"
+      },
+      {
+        "actor_id": "misp-944c3e9d-003d-43f9-bffd-f098bec755d7",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://socradar.io/blog/n0n-group-global-ports-shipping-leak"
+      },
+      {
+        "actor_id": "misp-944c3e9d-003d-43f9-bffd-f098bec755d7",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://socradar.io/blog/n0n-ransomware-ai-assisted-extortion"
+      }
+    ],
+    "reported_attribution": {
+      "classifications": [],
+      "countries": [],
+      "items": []
+    },
+    "search_names": [
+      "n0n"
+    ],
+    "source_ids": [
+      "external-reference",
+      "misp-galaxy"
+    ],
+    "status": "active",
+    "updated_at": "2026-11-23"
+  },
+  "generated_at": "2026-11-23T11:28:55Z"
+}

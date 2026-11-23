@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-11-16 10:20:40 UTC
+Generated: 2026-11-23 11:28:54 UTC
 
 ## Summary
 
-- Auto candidates: 462
+- Auto candidates: 486
 - Published items: 0
 - Rejected items: 0
 
@@ -46,6 +46,12 @@ Generated: 2026-11-16 10:20:40 UTC
   - Summary: The threat actor known as Blind Eagle has resurfaced with a new campaign targeting organizations in Latin America through judicial and administrative-themed phishing lures to deliver a remote access trojan (RAT) that shares its lineage with AsyncRAT 
 
 ### APT18
+
+- **2026-11-19 / The Hacker News**
+  - Title: phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution
+  - URL: https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html
+  - Matched names: COMBINE
+  - Summary: PHP's default file-based session storage can be made to return objects an attacker chose, by cutting off a session write at the right moment. When combined with a second weakness, such as a suitable gadget chain in the app, those objects can allow th
 
 - **2026-10-29 / The Hacker News**
   - Title: Telegram Android Flaw Lets Attackers Run Code When Users Answer Voice Calls
@@ -238,6 +244,54 @@ Generated: 2026-11-16 10:20:40 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-11-21 / SecurityWeek**
+  - Title: President Trump Taps Kirsten Davies as National Cyber Director
+  - URL: https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director
+  - Matched names: LEAD
+  - Summary: White House says the battle-tested cyber leader will drive an America First cyber strategy. The post President Trump Taps Kirsten Davies as National Cyber Director appeared first on SecurityWeek .
+
+- **2026-11-20 / Microsoft Security Blog**
+  - Title: Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem
+  - Matched names: LEAD
+  - Summary: We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeare
+
+- **2026-11-20 / SecurityWeek**
+  - Title: Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE
+  - URL: https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce
+  - Matched names: LEAD
+  - Summary: Tracked as CVE-2026-132825, the bug is a heap-based buffer overflow that could lead to remote code execution (RCE). The post Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE appeared first on SecurityWeek .
+
+- **2026-11-20 / The Hacker News**
+  - Title: The Path to AI Autonomy in the SOC
+  - URL: https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html
+  - Matched names: LEAD
+  - Summary: Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. 
+
+- **2026-11-19 / The Hacker News**
+  - Title: Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites
+  - URL: https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html
+  - Matched names: LEAD
+  - Summary: Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a site takeover or remote code execution, and the projec
+
+- **2026-11-18 / The Hacker News**
+  - Title: CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution
+  - URL: https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html
+  - Matched names: LEAD
+  - Summary: The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has urged organizations to immediately patch a newly disclosed critical security flaw impacting Oracle Java. The flaw, tracked as CVE-2026-114938 (CVSS score: 8.1), refers to a case of 
+
+- **2026-11-18 / Cisco Talos**
+  - Title: CVE-2026-114938: Critical vulnerability in OpenJDK Java
+  - URL: https://blog.talosintelligence.com/java4shell
+  - Matched names: LEAD
+  - Summary: Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).
+
+- **2026-11-18 / The Hacker News**
+  - Title: Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required
+  - URL: https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html
+  - Matched names: LEAD
+  - Summary: A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF) The vulnerability, tracked as CVE-2026-129448 (CVSS score: 9.8)
 
 - **2026-11-13 / BleepingComputer**
   - Title: How one AI agent exposed five critical enterprise security gaps
@@ -1195,6 +1249,14 @@ Generated: 2026-11-16 10:20:40 UTC
   - Matched names: Dark Caracal
   - Summary: Threat actors linked by Arctic Wolf to Dark Caracal with medium confidence deployed a previously undocumented Go-based malware framework, GoCaracal, during a June 2026 intrusion at an unnamed communications organization in Venezuela. GoCaracal provid
 
+### Darkhotel
+
+- **2026-11-16 / Palo Alto Unit 42**
+  - Title: QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments
+  - URL: https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments
+  - Matched names: Pioneer
+  - Summary: We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on 
+
 ### DragonBreath
 
 - **2026-07-17 / The Hacker News**
@@ -1212,6 +1274,12 @@ Generated: 2026-11-16 10:20:40 UTC
   - Summary: Storm-2570 is a ransomware affiliate that uses consistent post-compromise tools and techniques across deployments involving Qilin, DragonForce, Anubis, and BERT ransomware, and provides guidance to help defenders detect and disrupt this activity befo
 
 ### Dragonfly
+
+- **2026-11-20 / The Hacker News**
+  - Title: China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data
+  - URL: https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html
+  - Matched names: CASTLE
+  - Summary: The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE
 
 - **2026-11-13 / The Hacker News**
   - Title: Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins
@@ -1352,6 +1420,14 @@ Generated: 2026-11-16 10:20:40 UTC
   - URL: https://www.welivesecurity.com/en/eset-research/gamaredon-2025-leveraging-tunnels-workers-dead-drops-new-alliances
   - Matched names: Gamaredon
   - Summary: ESET Research analyzes Gamaredon’s new toolset and the group’s growing reliance on legitimate online services to hide its C&C infrastructure and exfiltrate stolen data
+
+### Gorbag
+
+- **2026-11-03 / ESET WeLiveSecurity**
+  - Title: Gorbag: Orcs at the border harvesting intelligence from Ukraine
+  - URL: https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine
+  - Matched names: Gorbag
+  - Summary: ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line
 
 ### HAFNIUM
 
@@ -1519,6 +1595,14 @@ Generated: 2026-11-16 10:20:40 UTC
   - Matched names: APT-Q-95, NightEagle
   - Summary: Enterprises in Russia have emerged as the target of three threat activity clusters tracked as NightEagle, Hacking Cat, and Toy Ghouls, according to multiple reports from Kaspersky. The cybersecurity vendor said it has identified attacks mounted by Ni
 
+### NoName057(16)
+
+- **2026-11-20 / SecurityWeek**
+  - Title: In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit
+  - URL: https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit
+  - Matched names: NoName057, NoName057(16), NoName05716
+  - Summary: Noteworthy stories that might have slipped under the radar: EU adds NoName057(16) to cyber sanctions list, malware targets CACs left in personal computers, Gemini agents targeted Epoch AI. The post In Other News: Norwegian Energy Firm Cyberattacks, S
+
 ### PLATINUM
 
 - **2026-08-20 / The Record**
@@ -1534,6 +1618,12 @@ Generated: 2026-11-16 10:20:40 UTC
   - Summary: A previously unreported cyber espionage operation dubbed SilkParasite has been observed targeting government bodies in Central Asia. The intrusion set makes use of seven remote access tool (RAT) families, five of which have never been previously docu
 
 ### Play
+
+- **2026-11-20 / SecurityWeek**
+  - Title: Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday
+  - URL: https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday
+  - Matched names: Play
+  - Summary: Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first o
 
 - **2026-11-14 / SecurityWeek**
   - Title: Is AI Making Us Worse at Cybersecurity?
@@ -2049,7 +2139,21 @@ Generated: 2026-11-16 10:20:40 UTC
   - Matched names: Sima
   - Summary: Cybersecurity researchers have identified a cluster of 101 npm packages that are used to trap developers into a WhatsApp group subscriber campaign dubbed PhantomSub. "The malicious packages abuse the 'Baileys' WhatsApp open source project to add the 
 
+### SlippyNunchucks
+
+- **2026-11-04 / ESET WeLiveSecurity**
+  - Title: SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware
+  - URL: https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware
+  - Matched names: SlippyNunchucks
+  - Summary: ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method
+
 ### Star Blizzard
+
+- **2026-11-18 / The Hacker News**
+  - Title: Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization
+  - URL: https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html
+  - Matched names: COLD RELIC, COLDRIVER, UNC4057
+  - Summary: The Russia-linked cyber espionage group known as Cold Relic (formerly COLDRIVER and UNC4057) has been observed weaponizing a single cloud compromise into a launchpad for a series of linked intrusions resulting in third-party compromise. Google's Mand
 
 - **2026-09-29 / The Hacker News**
   - Title: Russia's Star Blizzard Targets 100+ Organizations With Fake Event Invites to Deliver Backdoor
@@ -2375,6 +2479,12 @@ Generated: 2026-11-16 10:20:40 UTC
 
 ### UTA0178
 
+- **2026-11-20 / The Hacker News**
+  - Title: China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data
+  - URL: https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html
+  - Matched names: ARMORY CASTLE, UNC5221
+  - Summary: The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE
+
 - **2026-10-16 / The Hacker News**
   - Title: China-Linked Hackers Exploited BeyondTrust Zero-Day to Take Over Remote Support Servers
   - URL: https://thehackernews.com/2026/10/china-linked-hackers-exploited.html
@@ -2410,6 +2520,48 @@ Generated: 2026-11-16 10:20:40 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-11-23 / The Hacker News**
+  - Title: AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms
+  - URL: https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html
+  - Matched names: Thor
+  - Summary: The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned
+
+- **2026-11-21 / BleepingComputer**
+  - Title: Microsoft Entra Connect Health flaw exploited to steal tenant data
+  - URL: https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data
+  - Matched names: Thor
+  - Summary: Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]
+
+- **2026-11-21 / BleepingComputer**
+  - Title: Rackspace Spot breach let hackers access customer Kubernetes secrets
+  - URL: https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets
+  - Matched names: Thor
+  - Summary: Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]
+
+- **2026-11-20 / The Hacker News**
+  - Title: China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data
+  - URL: https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html
+  - Matched names: Thor
+  - Summary: The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE
+
+- **2026-11-20 / The Hacker News**
+  - Title: The Path to AI Autonomy in the SOC
+  - URL: https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html
+  - Matched names: Thor
+  - Summary: Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. 
+
+- **2026-11-19 / The Hacker News**
+  - Title: Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication
+  - URL: https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html
+  - Matched names: Thor
+  - Summary: A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today. Fixed versions are out for all supported branch
+
+- **2026-11-19 / The Hacker News**
+  - Title: Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions
+  - URL: https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html
+  - Matched names: Thor
+  - Summary: N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management interfaces and APIs. "We have taken steps to mitigate the thr
 
 - **2026-11-15 / The Hacker News**
   - Title: Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent

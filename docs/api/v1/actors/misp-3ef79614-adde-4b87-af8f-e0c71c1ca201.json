@@ -1,0 +1,97 @@
+{
+  "actor": {
+    "actor_id": "misp-3ef79614-adde-4b87-af8f-e0c71c1ca201",
+    "canonical_name": "StingyBasilisk",
+    "confidence": "source-provided",
+    "merged_actor_ids": [
+      "misp-3ef79614-adde-4b87-af8f-e0c71c1ca201"
+    ],
+    "misp_uuid": "3ef79614-adde-4b87-af8f-e0c71c1ca201",
+    "mitre_id": null,
+    "names": [
+      {
+        "compact_normalized_name": "stingybasilisk",
+        "confidence": "source-provided",
+        "display_group_key": "stingybasilisk",
+        "name": "StingyBasilisk",
+        "name_type": "canonical",
+        "name_types": [
+          "canonical"
+        ],
+        "naming_org": "MISP Galaxy",
+        "normalized_name": "stingybasilisk",
+        "source_id": "misp-galaxy",
+        "source_urls": [
+          "https://socfortress.medium.com/malware-spreads-across-isolated-government-networks-via-smb-and-pipes-a4f782e35046?source=rss-36613248f635------2"
+        ],
+        "sources": [
+          {
+            "name_types": [
+              "canonical"
+            ],
+            "naming_org": "MISP Galaxy",
+            "source_ids": [
+              "misp-galaxy"
+            ],
+            "source_relations": [],
+            "source_urls": [
+              "https://socfortress.medium.com/malware-spreads-across-isolated-government-networks-via-smb-and-pipes-a4f782e35046?source=rss-36613248f635------2"
+            ]
+          }
+        ],
+        "variants": [
+          "StingyBasilisk"
+        ]
+      }
+    ],
+    "naming_sources": [
+      "MISP Galaxy"
+    ],
+    "observed_techniques": {
+      "items": [],
+      "tactic_groups": [],
+      "tactics": [],
+      "total": 0
+    },
+    "overview": {
+      "generated": false,
+      "sources": [
+        {
+          "source_id": "misp-galaxy",
+          "source_name": "MISP Galaxy",
+          "source_urls": [
+            "https://github.com/MISP/misp-galaxy/blob/main/clusters/threat-actor.json"
+          ]
+        }
+      ],
+      "text": "StingyBasilisk is an unattributed espionage actor with active infrastructure since at least April 2022; its initial access vector is unknown. In February 2026, it expanded laterally using SMB and a modified Impacket atexec tool to execute commands through scheduled tasks. It maintains persistence through COM hijacking and abuse of the Windows Time service. Its custom agents relay C2 traffic through named pipes over SMB, while the Go-based HenMapCaCon.dll backdoor supports file access and exfiltration."
+    },
+    "primary_source": "misp-galaxy",
+    "recent_activity": [],
+    "references": [
+      {
+        "actor_id": "misp-3ef79614-adde-4b87-af8f-e0c71c1ca201",
+        "source_id": "external-reference",
+        "source_ids": [
+          "external-reference"
+        ],
+        "url": "https://socfortress.medium.com/malware-spreads-across-isolated-government-networks-via-smb-and-pipes-a4f782e35046?source=rss-36613248f635------2"
+      }
+    ],
+    "reported_attribution": {
+      "classifications": [],
+      "countries": [],
+      "items": []
+    },
+    "search_names": [
+      "StingyBasilisk"
+    ],
+    "source_ids": [
+      "external-reference",
+      "misp-galaxy"
+    ],
+    "status": "active",
+    "updated_at": "2026-11-23"
+  },
+  "generated_at": "2026-11-23T11:28:55Z"
+}

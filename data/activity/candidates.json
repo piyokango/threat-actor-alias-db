@@ -408,6 +408,23 @@
     "url": "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html"
   },
   {
+    "actor_id": "mitre-g0026",
+    "canonical_name": "APT18",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "30719ba1c38d8ad69d75",
+    "matched_names": [
+      "COMBINE"
+    ],
+    "published_date": "2026-11-19",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "PHP's default file-based session storage can be made to return objects an attacker chose, by cutting off a session write at the right moment. When combined with a second weakness, such as a suitable gadget chain in the app, those objects can allow the attacker to run code on the server. Today's PHP releases fix the flaw, called phpAfterShell. The flaw is tracked as CVE-2026-126714 and rated",
+    "title": "phpAfterShell Explained: How Hackers Could Turn a PHP Session Flaw Into Code Execution",
+    "url": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html"
+  },
+  {
     "actor_id": "mitre-g0007",
     "canonical_name": "APT28",
     "collected_at": "2026-08-31T09:02:07Z",
@@ -1804,7 +1821,7 @@
   {
     "actor_id": "mitre-g0096",
     "canonical_name": "APT41",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://blog.talosintelligence.com/rss/",
     "id": "0e8577db46465cec6263",
     "matched_names": [
@@ -1953,6 +1970,142 @@
     "summary": "Suppose an AI agent is asked to sort support tickets and look up account details. A ticket contains instructions that lead the agent to export records to an unfamiliar destination. The agent can make the request because its identity has access to the records and its connected tools allow the action. That kind of scenario raises a response question: what does “stop the agent” actually mean? A",
     "title": "When an AI Agent Goes Wrong, Can You Stop It?",
     "url": "https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "e52048890e36baf81559",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-18",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has urged organizations to immediately patch a newly disclosed critical security flaw impacting Oracle Java. The flaw, tracked as CVE-2026-114938 (CVSS score: 8.1), refers to a case of out-of-bounds write that can lead to denial-of-service (DoS) or remote code execution under certain conditions. \"This critical memory-corruption",
+    "title": "CISA Urges Immediate Patching of Java4Shell Flaw That Could Allow Remote Code Execution",
+    "url": "https://thehackernews.com/2026/11/cisa-urges-immediate-patching-of.html"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://blog.talosintelligence.com/rss/",
+    "id": "60c6c7eb961a2a9dd002",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-18",
+    "publisher": "Cisco Talos",
+    "review_status": "auto_candidate",
+    "source_type": "vendor_report",
+    "summary": "Cisco Talos is tracking the disclosure of a critical vulnerability in OpenJDK Java (CVE-2026-114938), dubbed “Java4Shell,” with a CVSS 4.0 score of 9.2 that may lead to unauthenticated remote code execution (RCE).",
+    "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
+    "url": "https://blog.talosintelligence.com/java4shell"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "639de4e2cd073a7f23a9",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-18",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "A critical security flaw in Apache Roller, an open-source, Java-based blogging platform, has come under active exploitation in the wild, according to the Apache Software Foundation (ASF) The vulnerability, tracked as CVE-2026-129448 (CVSS score: 9.8), is a case of unauthenticated deserialization in the XML-RPC endpoint that could lead to remote code execution. \"Deserialization of Untrusted",
+    "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
+    "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "7e482fecdf5cea264189",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-19",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Under specific conditions, a critical vulnerability in Drupal core can allow an attacker without login credentials to use the built-in installer to attempt to reinstall a site. That can lead to a site takeover or remote code execution, and the project rates the vulnerable configurations as uncommon. Fixed releases for all supported branches shipped yesterday. The Drupal Security Team disclosed",
+    "title": "Drupal Patches Critical Installer Flaw That Could Give Unauthenticated Attackers Control of Sites",
+    "url": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:51Z",
+    "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "id": "41a6bae438437e5582b9",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "Microsoft Security Blog",
+    "review_status": "auto_candidate",
+    "source_type": "vendor_report",
+    "summary": "We're honored that Microsoft has once again been recognized as a Leader in the 2026 Gartner® Magic Quadrant™ for Security Information and Event Management (SIEM). The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM appeared first on Microsoft Security Blog .",
+    "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for SIEM",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/20/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-siem"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.securityweek.com/feed/",
+    "id": "81a74daaafb91ee00502",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "SecurityWeek",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Tracked as CVE-2026-132825, the bug is a heap-based buffer overflow that could lead to remote code execution (RCE). The post Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE appeared first on SecurityWeek .",
+    "title": "Ruby Patches Ruby2Shell Vulnerability That Could Lead to RCE",
+    "url": "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "09a78ce24c6a8bc2667f",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure",
+    "title": "The Path to AI Autonomy in the SOC",
+    "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html"
+  },
+  {
+    "actor_id": "mitre-g0096",
+    "canonical_name": "APT41",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.securityweek.com/feed/",
+    "id": "186f30b8bea9545b46ab",
+    "matched_names": [
+      "LEAD"
+    ],
+    "published_date": "2026-11-21",
+    "publisher": "SecurityWeek",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "White House says the battle-tested cyber leader will drive an America First cyber strategy. The post President Trump Taps Kirsten Davies as National Cyber Director appeared first on SecurityWeek .",
+    "title": "President Trump Taps Kirsten Davies as National Cyber Director",
+    "url": "https://www.securityweek.com/president-trump-taps-kirsten-davies-as-national-cyber-director"
   },
   {
     "actor_id": "misp-947a450a-df6c-4c2e-807b-0da8ecea1d26",
@@ -2570,7 +2723,7 @@
   {
     "actor_id": "mitre-g0060",
     "canonical_name": "BRONZE BUTLER",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://www.welivesecurity.com/feed/",
     "id": "5d3921d603909cef5682",
     "matched_names": [
@@ -3214,6 +3367,23 @@
     "url": "https://thehackernews.com/2026/08/gocaracal-malware-uses-ethereum-smart.html"
   },
   {
+    "actor_id": "mitre-g0012",
+    "canonical_name": "Darkhotel",
+    "collected_at": "2026-11-23T11:28:52Z",
+    "feed_url": "https://unit42.paloaltonetworks.com/feed/",
+    "id": "84e93a6a458e4b73ceae",
+    "matched_names": [
+      "Pioneer"
+    ],
+    "published_date": "2026-11-16",
+    "publisher": "Palo Alto Unit 42",
+    "review_status": "auto_candidate",
+    "source_type": "vendor_report",
+    "summary": "We uncover a Southeast Asian cyberespionage campaign deploying PerfectPioneer RAT, modular KUKURAT and stealth HTTP/3 C2 communication channels. The post QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments appeared first on Unit 42 .",
+    "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
+    "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments"
+  },
+  {
     "actor_id": "misp-708102cb-0bdd-4a3a-bc15-bcd3d15a7c7b",
     "canonical_name": "DragonBreath",
     "collected_at": "2026-07-20T05:58:52Z",
@@ -3314,6 +3484,23 @@
     "summary": "An international police operation took down servers behind Gootloader, CastleRAT and StealC this week. Criminals used the three malware tools to gain access to computers, steal passwords, and launch ransomware attacks. Police also seized about 6.4 million stolen logins belonging to more than 40,000 victims, according to Germany's Federal Criminal Police Office (BKA). Gootloader is a loader:",
     "title": "Operation Endgame Takes Down Gootloader, CastleRAT and StealC Servers, Seizes 6.4M Stolen Logins",
     "url": "https://thehackernews.com/2026/11/operation-endgame-takes-down-gootloader.html"
+  },
+  {
+    "actor_id": "mitre-g0035",
+    "canonical_name": "Dragonfly",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "ff0be2ec9356f5f6f902",
+    "matched_names": [
+      "CASTLE"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized",
+    "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+    "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
   },
   {
     "actor_id": "mitre-g1006",
@@ -3603,6 +3790,23 @@
     "summary": "A Russian advanced persistent threat (APT) group has continued to evolve and expand its malware arsenal as part of its ongoing cyber onslaught against Ukraine throughout 2025. Slovakian cybersecurity company ESET said it observed 35 distinct spear-phishing campaigns mounted by Gamaredon against new targets, with most of them taking place in the second half of the year. Primary targets of these",
     "title": "Gamaredon Expands Ukraine Attacks with New Malware and Cloud Service Abuse",
     "url": "https://thehackernews.com/2026/06/gamaredon-expands-ukraine-attacks-with.html"
+  },
+  {
+    "actor_id": "misp-f07ba380-bd12-4c44-a4b2-238db4249465",
+    "canonical_name": "Gorbag",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.welivesecurity.com/feed/",
+    "id": "c44bd3dd1a106c7d8d70",
+    "matched_names": [
+      "Gorbag"
+    ],
+    "published_date": "2026-11-03",
+    "publisher": "ESET WeLiveSecurity",
+    "review_status": "auto_candidate",
+    "source_type": "vendor_report",
+    "summary": "ESET researchers uncover Gorbag, a Russia-aligned group using simple infostealers to harvest data from Ukrainian organizations near the front line",
+    "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
+    "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine"
   },
   {
     "actor_id": "mitre-g0125",
@@ -3999,6 +4203,25 @@
     "url": "https://therecord.media/hacking-group-nighteagle-expands-russia-china"
   },
   {
+    "actor_id": "misp-e62937d0-dec6-4c39-a836-e43b1d138df4",
+    "canonical_name": "NoName057(16)",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.securityweek.com/feed/",
+    "id": "f18918080d2f1ad0b785",
+    "matched_names": [
+      "NoName057",
+      "NoName057(16)",
+      "NoName05716"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "SecurityWeek",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Noteworthy stories that might have slipped under the radar: EU adds NoName057(16) to cyber sanctions list, malware targets CACs left in personal computers, Gemini agents targeted Epoch AI. The post In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit appeared first on SecurityWeek .",
+    "title": "In Other News: Norwegian Energy Firm Cyberattacks, Supercomputer Hack, New Nightmare Eclipse Exploit",
+    "url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit"
+  },
+  {
     "actor_id": "mitre-g0068",
     "canonical_name": "PLATINUM",
     "collected_at": "2026-08-24T03:44:05Z",
@@ -4337,6 +4560,23 @@
     "summary": "Overreliance on AI could erode the creativity, clear communication, and critical thinking security teams need when there’s no playbook. The post Is AI Making Us Worse at Cybersecurity? appeared first on SecurityWeek .",
     "title": "Is AI Making Us Worse at Cybersecurity?",
     "url": "https://www.securityweek.com/is-ai-making-us-worse-at-cybersecurity"
+  },
+  {
+    "actor_id": "mitre-g1040",
+    "canonical_name": "Play",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.securityweek.com/feed/",
+    "id": "18e2704f8a689e38f53e",
+    "matched_names": [
+      "Play"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "SecurityWeek",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Experts commented on whether AI-accelerated patching played a role, the need for tested rollback plans, and the fragility of interconnected systems. The post Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday appeared first on SecurityWeek .",
+    "title": "Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday",
+    "url": "https://www.securityweek.com/industry-reactions-to-major-outages-and-ai-patching-questions-feedback-friday"
   },
   {
     "actor_id": "mitre-g0024",
@@ -5418,6 +5658,23 @@
     "url": "https://thehackernews.com/2026/11/attackers-exploit-critical-siemens.html"
   },
   {
+    "actor_id": "misp-ebd89c47-0789-4e20-8d17-30be2b85b2b8",
+    "canonical_name": "SlippyNunchucks",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.welivesecurity.com/feed/",
+    "id": "8ba70580211a8c62cb32",
+    "matched_names": [
+      "SlippyNunchucks"
+    ],
+    "published_date": "2026-11-04",
+    "publisher": "ESET WeLiveSecurity",
+    "review_status": "auto_candidate",
+    "source_type": "vendor_report",
+    "summary": "ESET Research analyzes a DNS hijacking operation abusing insecure HTTP communications in Windows versions of Sogou Input Method",
+    "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
+    "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware"
+  },
+  {
     "actor_id": "mitre-g1033",
     "canonical_name": "Star Blizzard",
     "collected_at": "2026-10-05T09:46:59Z",
@@ -5450,6 +5707,25 @@
     "summary": "Since January 2026, Microsoft has observed Russian state threat actor Star Blizzard evolve their detection evasion capabilities through large-scale phishing campaigns, the use of accounts on compromised websites, and a novel malware delivery technique, tracked by Microsoft as “RedFlick”. The post Star Blizzard refines phishing and malware delivery with the RedFlick technique appeared first on Microsoft Security Blog .",
     "title": "Star Blizzard refines phishing and malware delivery with the RedFlick technique",
     "url": "https://www.microsoft.com/en-us/security/blog/2026/09/29/star-blizzard-refines-phishing-and-malware-delivery-with-the-redflick-technique"
+  },
+  {
+    "actor_id": "mitre-g1033",
+    "canonical_name": "Star Blizzard",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "3dccdbb9a89890d2fa85",
+    "matched_names": [
+      "COLD RELIC",
+      "COLDRIVER",
+      "UNC4057"
+    ],
+    "published_date": "2026-11-18",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The Russia-linked cyber espionage group known as Cold Relic (formerly COLDRIVER and UNC4057) has been observed weaponizing a single cloud compromise into a launchpad for a series of linked intrusions resulting in third-party compromise. Google's Mandiant and Threat Intelligence Group (GTIG) said it investigated a 2026 compromise at a U.S.-based organization in which the adversary leveraged",
+    "title": "Russian COLD RELIC Hackers Use Stolen Google Workspace Data to Breach Second U.S. Organization",
+    "url": "https://thehackernews.com/2026/11/russian-cold-relic-hackers-use-stolen.html"
   },
   {
     "actor_id": "misp-301ffea9-edd5-4d89-a65f-8add8e34e95d",
@@ -5884,7 +6160,7 @@
   {
     "actor_id": "mitre-g0010",
     "canonical_name": "Turla",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://www.welivesecurity.com/feed/",
     "id": "f16dc8b7c0d663082995",
     "matched_names": [
@@ -6003,7 +6279,7 @@
   {
     "actor_id": "misp-87e0e168-99df-4863-9fd1-23f529c5f24c",
     "canonical_name": "UAT-11473",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://blog.talosintelligence.com/rss/",
     "id": "92d6a58e3285af1855c1",
     "matched_names": [
@@ -6221,6 +6497,24 @@
     "summary": "The China-nexus cyber espionage group tracked as Armory Castle (previously UNC5221 or Warp Panda) exploited a newly disclosed security flaw in BeyondTrust Remote Support (formerly Bomgar) as a zero-day in late August 2026. The vulnerability, tracked as CVE-2026-102764 (CVSS score: 9.3), is a case of improper origin validation in an internal messaging component that could be exploited by a",
     "title": "China-Linked Hackers Exploited BeyondTrust Zero-Day to Take Over Remote Support Servers",
     "url": "https://thehackernews.com/2026/10/china-linked-hackers-exploited.html"
+  },
+  {
+    "actor_id": "misp-f288f686-b5b3-4c86-9960-5f8fb18709a3",
+    "canonical_name": "UTA0178",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "ce773a8bcf70f4901497",
+    "matched_names": [
+      "ARMORY CASTLE",
+      "UNC5221"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized",
+    "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+    "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
   },
   {
     "actor_id": "misp-e9a6cbd7-ca27-4894-ae20-9d11c06fdc02",
@@ -7313,7 +7607,7 @@
   {
     "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
     "canonical_name": "VantaCore",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://blog.talosintelligence.com/rss/",
     "id": "d01ad9b352e50c91e7f2",
     "matched_names": [
@@ -7432,7 +7726,7 @@
   {
     "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
     "canonical_name": "VantaCore",
-    "collected_at": "2026-11-16T10:20:38Z",
+    "collected_at": "2026-11-23T11:28:53Z",
     "feed_url": "https://blog.talosintelligence.com/rss/",
     "id": "cd177d95b5bb1677c305",
     "matched_names": [
@@ -7602,7 +7896,7 @@
   {
     "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
     "canonical_name": "VantaCore",
-    "collected_at": "2026-11-16T10:20:36Z",
+    "collected_at": "2026-11-23T11:28:51Z",
     "feed_url": "https://www.microsoft.com/en-us/security/blog/feed/",
     "id": "f40ebe9257f1d9697956",
     "matched_names": [
@@ -7649,6 +7943,125 @@
     "summary": "Meta was fined €805 million in Italy yesterday over a Facebook for Android feature that suggests photos and videos from users' phone galleries for them to post. The Garante, Italy's data protection authority, found that the feature was enabled by default and that the app accessed Italian users' photos, videos, and related metadata without their explicit consent. The company has 60 days to",
     "title": "Italy Fines Meta €805 Million Over Facebook's Android Gallery Access Without Explicit Consent",
     "url": "https://thehackernews.com/2026/11/italy-fines-meta-805-million-over.html"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "8fba93d52a79ce856f39",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-19",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "A critical flaw in VMware vCenter lets an attacker with network access bypass authentication and gain unauthorized access to the system, Broadcom, which owns VMware, said in an advisory published today. Fixed versions are out for all supported branches, and the company lists no workaround. vCenter is the central console for managing an organization's ESX hosts and virtual machines. The",
+    "title": "Critical VMware vCenter Zero-Day Flaw Lets Network Attackers Bypass Authentication",
+    "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "edad8a5ab7470e1de0a6",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-19",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "N-able on Wednesday disclosed that unknown threat actors gained unauthorized access to one of the servers in the Mail Assure and Spam Experts Hosted Cloud, causing it to disable management interfaces and APIs. \"We have taken steps to mitigate the threat and are continuing to harden our services to reduce the risk of recurrence,\" N-able said. \"The investigation is ongoing, but at this time we",
+    "title": "Hackers Breach N-able Cloud Server, Disrupting Email Security Management Across 3 Regions",
+    "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "9d69b05da9cde2a2fd4d",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The suspected China-nexus cyber espionage group known as Armory Castle (formerly UNC5221) has been attributed to the zero-day exploitation of a critical security flaw in VMware vCenter Server in early September 2026. The vulnerability, tracked as CVE-2026-123890 (CVSS score: 9.8), is a case of authentication bypass in the VMware Directory Service that could be exploited to gain unauthorized",
+    "title": "China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data",
+    "url": "https://thehackernews.com/2026/11/china-linked-hackers-exploit-critical.html"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "99b38a24ac7d9ae993f8",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-20",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Security leaders are about to hand AI agents a lot more authority. In a recent a16z survey of CISOs at organizations with more than 1,000 employees, 36% said they are comfortable today letting AI agents act autonomously on low-risk security actions. In 12 months from now, 60% expect to be comfortable at that level. Overall, AI SOC was the highest ranking initiative for 2027. The pressure",
+    "title": "The Path to AI Autonomy in the SOC",
+    "url": "https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.bleepingcomputer.com/feed/",
+    "id": "0a9199c85207a317f58c",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-21",
+    "publisher": "BleepingComputer",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Microsoft is warning organizations that it suffered a data breach after attackers exploited a vulnerability in its Entra Connect Health service to gain unauthorized access to administrator email addresses and tenant configuration information. [...]",
+    "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data",
+    "url": "https://www.bleepingcomputer.com/news/security/microsoft-entra-connect-health-flaw-exploited-to-steal-tenant-data"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:53Z",
+    "feed_url": "https://www.bleepingcomputer.com/feed/",
+    "id": "f5753d86ec3857de6b07",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-21",
+    "publisher": "BleepingComputer",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "Rackspace warned customers that hackers breached its Rackspace Spot cloud platform using compromised credentials, allowing them to deploy unauthorized workloads and access Kubernetes secrets in customer clusters. [...]",
+    "title": "Rackspace Spot breach let hackers access customer Kubernetes secrets",
+    "url": "https://www.bleepingcomputer.com/news/security/rackspace-spot-breach-let-hackers-access-customer-kubernetes-secrets"
+  },
+  {
+    "actor_id": "misp-f668a512-ecf2-40ef-b75d-51b3aa9a121a",
+    "canonical_name": "VantaCore",
+    "collected_at": "2026-11-23T11:28:54Z",
+    "feed_url": "https://feeds.feedburner.com/TheHackersNews",
+    "id": "61d55bdca0527dda2f2d",
+    "matched_names": [
+      "Thor"
+    ],
+    "published_date": "2026-11-23",
+    "publisher": "The Hacker News",
+    "review_status": "auto_candidate",
+    "source_type": "news",
+    "summary": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned activity has resulted in unauthorized financial transactions at banking and financial services entities, as well as technology service providers",
+    "title": "AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+    "url": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"
   },
   {
     "actor_id": "misp-2ac0db88-8e88-447b-ad44-f781326f5884",
