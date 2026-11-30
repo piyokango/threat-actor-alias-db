@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-11-23 11:28:54 UTC
+Generated: 2026-11-30 12:36:12 UTC
 
 ## Summary
 
-- Auto candidates: 486
+- Auto candidates: 501
 - Published items: 0
 - Rejected items: 0
 
@@ -244,6 +244,18 @@ Generated: 2026-11-23 11:28:54 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-11-30 / BleepingComputer**
+  - Title: Com group leader gets 14.5 years for blackmailing young girls
+  - URL: https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls
+  - Matched names: LEAD
+  - Summary: One of the leaders of "The Com," an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]
+
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security
+  - Matched names: LEAD
+  - Summary: We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year. The post Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security appeared
 
 - **2026-11-21 / SecurityWeek**
   - Title: President Trump Taps Kirsten Davies as National Cyber Director
@@ -778,6 +790,14 @@ Generated: 2026-11-23 11:28:54 UTC
   - URL: https://www.microsoft.com/en-us/security/blog/2026/06/24/cnapp-evolution-how-microsoft-aligns-with-leading-cloud-risk-management-platforms
   - Matched names: LEAD
   - Summary: Learn how CNAPP platforms are helping organizations prioritize exploitable risks, reduce exposure, and operationalize security across the application lifecycle. The post CNAPP evolution: How Microsoft aligns with leading cloud risk management platfor
+
+### Andariel
+
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - Matched names: Onyx Sleet
+  - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 ### Attor
 
@@ -1475,6 +1495,12 @@ Generated: 2026-11-23 11:28:54 UTC
 
 ### Inception
 
+- **2026-11-24 / The Hacker News**
+  - Title: Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
+  - URL: https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html
+  - Matched names: Inception
+  - Summary: A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is 
+
 - **2026-09-24 / The Hacker News**
   - Title: Unpatched OnePlus Flaws Let Installed Android Apps Gain Root Without Permissions
   - URL: https://thehackernews.com/2026/09/unpatched-oneplus-flaws-let-installed.html
@@ -1617,7 +1643,21 @@ Generated: 2026-11-23 11:28:54 UTC
   - Matched names: PARASITE
   - Summary: A previously unreported cyber espionage operation dubbed SilkParasite has been observed targeting government bodies in Central Asia. The intrusion set makes use of seven remote access tool (RAT) families, five of which have never been previously docu
 
+### Pearl Sleet
+
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - Matched names: Pearl Sleet
+  - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
+
 ### Play
+
+- **2026-11-30 / BleepingComputer**
+  - Title: RuneScape dev discloses breach, warns players to change passwords
+  - URL: https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach
+  - Matched names: Play
+  - Summary: Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]
 
 - **2026-11-20 / SecurityWeek**
   - Title: Industry Reactions to Major Outages and AI Patching Debate: Feedback Friday
@@ -1778,6 +1818,12 @@ Generated: 2026-11-23 11:28:54 UTC
   - Summary: Amazon has tied the September 2025 hijack of the npm packages debug and chalk to North Korea. For ten months, the incident sat in the public record as crypto theft: a maintainer phished through a lookalike npm domain and a wallet-draining script push
 
 ### Salt Typhoon
+
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - Matched names: Salt Typhoon
+  - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 - **2026-09-17 / ESET WeLiveSecurity**
   - Title: Beware the SparroWock: The backdoor that bites, the commands that catch
@@ -1942,6 +1988,12 @@ Generated: 2026-11-23 11:28:54 UTC
   - Summary: The outpost will have its own director, though no one has yet been named for the post, and support the command’s nascent Cyber Warfare Innovation Center (CIWC).
 
 ### ShinyHunters
+
+- **2026-11-24 / The Hacker News**
+  - Title: Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site
+  - URL: https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html
+  - Matched names: ShinyHunters
+  - Summary: A threat cluster previously assessed to be affiliated with the ShinyHunters extortion crew may have rebranded and continued operations under a new name called INCEPTION, according to Okta's Threat Intelligence team. The cluster, dubbed O-UNC-053, is 
 
 - **2026-10-28 / The Hacker News**
   - Title: ShinyHunters-Exploited Oracle PeopleSoft Zero-Day Turns Out to Be Three Chained Flaws
@@ -2169,6 +2221,12 @@ Generated: 2026-11-23 11:28:54 UTC
 
 ### Storm-0940
 
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - Matched names: Storm-0940
+  - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
+
 - **2026-10-22 / The Hacker News**
   - Title: China-Linked Hackers Use ARTEX AI Agents in ConnectWise Supply Chain Attack
   - URL: https://thehackernews.com/2026/10/china-linked-hackers-use-artex-ai.html
@@ -2196,6 +2254,14 @@ Generated: 2026-11-23 11:28:54 UTC
   - URL: https://www.microsoft.com/en-us/security/blog/2026/07/31/captivecrunch-midnight-blizzard-targets-travelers-worldwide-for-malware-delivery-and-credential-theft
   - Matched names: Storm-2945
   - Summary: Storm-2945, a sub-cluster of the Russian threat actor Midnight Blizzard, has been observed compromising the sign-in portals of hospitality-related organizations such as hotels since May 2026 in order to deliver malware to travelers and steal credenti
+
+### Storm-3358
+
+- **2026-11-25 / Microsoft Security Blog**
+  - Title: What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse
+  - Matched names: Storm-3358
+  - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 ### TA419
 
@@ -2521,8 +2587,32 @@ Generated: 2026-11-23 11:28:54 UTC
 
 ### VantaCore
 
+- **2026-11-28 / BleepingComputer**
+  - Title: College Board confirms data breach after unauthorized password changes
+  - URL: https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes
+  - Matched names: Thor
+  - Summary: College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
+
+- **2026-11-26 / The Hacker News**
+  - Title: 1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach
+  - URL: https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html
+  - Matched names: Thor
+  - Summary: Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets w
+
+- **2026-11-25 / The Hacker News**
+  - Title: U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion
+  - URL: https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html
+  - Matched names: Thor
+  - Summary: The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in "unauthorized access to a limited subset of its systems," the bureau said on Tuesday. As a precaution, it has taken
+
+- **2026-11-24 / The Hacker News**
+  - Title: Microsoft Fixes Azure API Management Classic Flaw as Actor Targets Customer Secrets
+  - URL: https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html
+  - Matched names: Thor
+  - Summary: Norway's National Security Authority (NSM) has disclosed that it became aware of a security vulnerability in Microsoft's Azure API Management (APIM) that has affected multiple businesses in the country, including energy companies Equinor and Skagerak
+
 - **2026-11-23 / The Hacker News**
-  - Title: AI-Assisted Cyberattacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms
+  - Title: AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms
   - URL: https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html
   - Matched names: Thor
   - Summary: The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country. This unsanctioned
@@ -3112,6 +3202,14 @@ Generated: 2026-11-23 11:28:54 UTC
   - URL: https://thehackernews.com/2026/07/tengu-botnet-reboots-compromised-linux.html
   - Matched names: Watchdog
   - Summary: A new Mirai-derived botnet called Tengu can use a compromised Linux device's hardware watchdog to trigger a reboot when defenders kill its main process. If that happens, Tengu's other persistence mechanisms get another chance to relaunch it. Nozomi N
+
+### Webworm
+
+- **2026-11-23 / The Hacker News**
+  - Title: Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access
+  - URL: https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html
+  - Matched names: Webworm
+  - Summary: The China-aligned threat actor known as Webworm is suspected to be using a custom version of the open-source SoftEther VPN Bridge tool in an attempt to remove recognizable detection fingerprints, while disguising it as network-monitoring software to 
 
 ### YoroTrooper
 
