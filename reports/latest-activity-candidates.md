@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-11-30 12:36:12 UTC
+Generated: 2026-12-07 12:20:45 UTC
 
 ## Summary
 
-- Auto candidates: 501
+- Auto candidates: 521
 - Published items: 0
 - Rejected items: 0
 
@@ -244,6 +244,24 @@ Generated: 2026-11-30 12:36:12 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-12-02 / The Hacker News**
+  - Title: Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI
+  - URL: https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html
+  - Matched names: LEAD
+  - Summary: Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the b
+
+- **2026-12-01 / The Hacker News**
+  - Title: 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
+  - URL: https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
+  - Matched names: LEAD
+  - Summary: Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high 
+
+- **2026-12-01 / Microsoft Security Blog**
+  - Title: Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems
+  - Matched names: LEAD
+  - Summary: ​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems. The post Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Op
 
 - **2026-11-30 / BleepingComputer**
   - Title: Com group leader gets 14.5 years for blackmailing young girls
@@ -817,6 +835,12 @@ Generated: 2026-11-30 12:36:12 UTC
 
 ### BRONZE BUTLER
 
+- **2026-12-03 / The Hacker News**
+  - Title: Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
+  - URL: https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
+  - Matched names: Nian
+  - Summary: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary st
+
 - **2026-11-13 / The Hacker News**
   - Title: When an AI Agent Goes Wrong, Can You Stop It?
   - URL: https://thehackernews.com/2026/11/when-ai-agent-goes-wrong-can-you-stop-it.html
@@ -1137,6 +1161,12 @@ Generated: 2026-11-30 12:36:12 UTC
 
 ### Cleaver
 
+- **2026-12-04 / The Hacker News**
+  - Title: Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data
+  - URL: https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+  - Matched names: Alibaba
+  - Summary: Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will s
+
 - **2026-11-11 / The Hacker News**
   - Title: AntiFox AI Pentesting Platform Linked to Attacks That Accessed AWS Production Secrets
   - URL: https://thehackernews.com/2026/11/antifox-ai-pentesting-platform-linked.html
@@ -1232,6 +1262,18 @@ Generated: 2026-11-30 12:36:12 UTC
   - Summary: The North Korean threat actors linked to the Contagious Interview campaign have been observed publishing 108 unique packages and web browser extensions spanning npm, Packagist, Go, and Google Chrome as part of an ongoing activity referred to as Polin
 
 ### Cyber Av3ngers
+
+- **2026-12-03 / The Hacker News**
+  - Title: Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
+  - URL: https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
+  - Matched names: Cyber Av3ngers
+  - Summary: A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary st
+
+- **2026-11-30 / Palo Alto Unit 42**
+  - Title: The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting
+  - URL: https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks
+  - Matched names: CyberAv3ngers
+  - Summary: We identified and analyzed a campaign by a threat actor group targeting internet-exposed industrial control systems (ICS). The post The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting appeared first on Unit 42 .
 
 - **2026-09-04 / The Record**
   - Title: US offers $10 million for info on Iranian allegedly behind cyberattacks on critical infrastructure
@@ -1555,6 +1597,12 @@ Generated: 2026-11-30 12:36:12 UTC
 
 ### Lazarus Group
 
+- **2026-12-07 / The Hacker News**
+  - Title: Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
+  - URL: https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
+  - Matched names: Zinc, ZINC
+  - Summary: Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting variou
+
 - **2026-08-12 / The Hacker News**
   - Title: Lazarus Exploits Windows Zero-Day to Gain SYSTEM Access and Deploy Backdoor
   - URL: https://thehackernews.com/2026/08/lazarus-exploits-windows-zero-day-to.html
@@ -1643,6 +1691,14 @@ Generated: 2026-11-30 12:36:12 UTC
   - Matched names: PARASITE
   - Summary: A previously unreported cyber espionage operation dubbed SilkParasite has been observed targeting government bodies in Central Asia. The intrusion set makes use of seven remote access tool (RAT) families, five of which have never been previously docu
 
+### Patchwork
+
+- **2026-12-07 / The Hacker News**
+  - Title: Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
+  - URL: https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
+  - Matched names: Chinastrats, Dropping Elephant, OPERATION HANGOVER, Operation Hangover, Patchwork, QUILTED TIGER, ZINC EMERSON
+  - Summary: Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting variou
+
 ### Pearl Sleet
 
 - **2026-11-25 / Microsoft Security Blog**
@@ -1652,6 +1708,18 @@ Generated: 2026-11-30 12:36:12 UTC
   - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 ### Play
+
+- **2026-12-05 / BleepingComputer**
+  - Title: CTM360: Fake Google Play and App Store pages push casino scams
+  - URL: https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams
+  - Matched names: Play
+  - Summary: [...]
+
+- **2026-12-03 / The Hacker News**
+  - Title: Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets
+  - URL: https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html
+  - Matched names: Play
+  - Summary: A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 
 
 - **2026-11-30 / BleepingComputer**
   - Title: RuneScape dev discloses breach, warns players to change passwords
@@ -1802,6 +1870,12 @@ Generated: 2026-11-30 12:36:12 UTC
   - Summary: Noteworthy stories that might have slipped under the radar: Invisible Unicode slips past phishing filters, US puts $10 million bounty on Iranian cyber official, military ties of Chinese hacking group QTFY. The post In Other News: InjectEave Attack, S
 
 ### Rocke
+
+- **2026-12-01 / The Hacker News**
+  - Title: Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution
+  - URL: https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html
+  - Matched names: Rocke
+  - Summary: Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin 
 
 - **2026-09-12 / SecurityWeek**
   - Title: Users in Houthi-Held Yemen Tried to Develop Advanced Weapons With AI, Anthropic Says
@@ -2455,6 +2529,14 @@ Generated: 2026-11-30 12:36:12 UTC
   - Matched names: UAC-0099
   - Summary: The Computer Emergency Response Team of Ukraine (CERT-UA) has warned of a new campaign that involves the use of a malicious program that's dressed up as a Notepad++ plugin to compromise Windows systems. The activity has been attributed by the agency 
 
+### UAT-10147
+
+- **2026-12-03 / Cisco Talos**
+  - Title: Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain
+  - URL: https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain
+  - Matched names: UAT-10147
+  - Summary: Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.
+
 ### UAT-11473
 
 - **2026-10-28 / Cisco Talos**
@@ -2586,6 +2668,48 @@ Generated: 2026-11-30 12:36:12 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-12-07 / The Hacker News**
+  - Title: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
+  - URL: https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+  - Matched names: Thor
+  - Summary: Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. 
+
+- **2026-12-07 / SecurityWeek**
+  - Title: CISA Adds Exploited Azure API Management Vulnerability to KEV
+  - URL: https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev
+  - Matched names: Thor
+  - Summary: Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .
+
+- **2026-12-05 / The Hacker News**
+  - Title: Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+  - URL: https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+  - Matched names: Thor
+  - Summary: Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announc
+
+- **2026-12-05 / BleepingComputer**
+  - Title: Mixpanel discloses new security breach impacting customers
+  - URL: https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers
+  - Matched names: Thor
+  - Summary: Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]
+
+- **2026-12-04 / BleepingComputer**
+  - Title: Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+  - URL: https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings
+  - Matched names: Thor
+  - Summary: Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]
+
+- **2026-12-03 / The Hacker News**
+  - Title: Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+  - URL: https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
+  - Matched names: Thor
+  - Summary: JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS
+
+- **2026-12-01 / The Hacker News**
+  - Title: Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack
+  - URL: https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html
+  - Matched names: Thor
+  - Summary: A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the co
 
 - **2026-11-28 / BleepingComputer**
   - Title: College Board confirms data breach after unauthorized password changes
