@@ -1,6 +1,6 @@
 # Threat Actor Alias DB update report
 
-Generated: 2026-12-07 12:20:50 UTC
+Generated: 2026-12-14 18:09:26 UTC
 
 ## Summary
 

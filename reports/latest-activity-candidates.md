@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-12-07 12:20:45 UTC
+Generated: 2026-12-14 18:09:24 UTC
 
 ## Summary
 
-- Auto candidates: 521
+- Auto candidates: 535
 - Published items: 0
 - Rejected items: 0
 
@@ -244,6 +244,24 @@ Generated: 2026-12-07 12:20:45 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-12-14 / SecurityWeek**
+  - Title: British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June
+  - URL: https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june
+  - Matched names: LEAD
+  - Summary: The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on Sec
+
+- **2026-12-11 / The Hacker News**
+  - Title: Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates
+  - URL: https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
+  - Matched names: LEAD
+  - Summary: The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spy
+
+- **2026-12-10 / The Hacker News**
+  - Title: Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups
+  - URL: https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html
+  - Matched names: LEAD
+  - Summary: A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform r
 
 - **2026-12-02 / The Hacker News**
   - Title: Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI
@@ -809,6 +827,26 @@ Generated: 2026-12-07 12:20:45 UTC
   - Matched names: LEAD
   - Summary: Learn how CNAPP platforms are helping organizations prioritize exploitable risks, reduce exposure, and operationalize security across the application lifecycle. The post CNAPP evolution: How Microsoft aligns with leading cloud risk management platfor
 
+### Akira
+
+- **2026-12-14 / BleepingComputer**
+  - Title: Akira ransomware disrupted in global takedown of 300 servers, domains
+  - URL: https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains
+  - Matched names: Akira
+  - Summary: An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocu
+
+- **2026-12-14 / The Record**
+  - Title: International law enforcement maneuver takes down Akira ransomware gang
+  - URL: https://therecord.media/akira-ransomware-takedown
+  - Matched names: Akira
+  - Summary: A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.
+
+- **2026-12-14 / The Hacker News**
+  - Title: Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
+  - URL: https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+  - Matched names: Akira
+  - Summary: An international law enforcement operation has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, ca
+
 ### Andariel
 
 - **2026-11-25 / Microsoft Security Blog**
@@ -834,6 +872,12 @@ Generated: 2026-12-07 12:20:45 UTC
   - Summary: Brazilian financial services, retail, and e-commerce organizations have become the target of a financially motivated threat actor dubbed Breeze Comet (formerly UNC5669) since 2024. Google Threat Intelligence Group (GTIG) and Mandiant teams described 
 
 ### BRONZE BUTLER
+
+- **2026-12-14 / The Record**
+  - Title: EU sanctions Iranian cyber unit over fridge sabotage attacks in France
+  - URL: https://therecord.media/iran-cyberattacks-france-eu
+  - Matched names: Nian
+  - Summary: The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.
 
 - **2026-12-03 / The Hacker News**
   - Title: Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
@@ -1303,6 +1347,14 @@ Generated: 2026-12-07 12:20:45 UTC
   - Matched names: Lace Tempest
   - Summary: Threat actors linked to the Cl0p (aka Chubby Scorpius, FIN11, Graceful Spider, and Lace Tempest) ransomware campaign are exploiting flaws in internet-exposed PTC Windmill and FlexPLM deployments as part of a new data extortion campaign. "Attackers ch
 
+### Daggerfly
+
+- **2026-12-13 / The Hacker News**
+  - Title: China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200
+  - URL: https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html
+  - Matched names: BRONZE HIGHLAND
+  - Summary: A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to
+
 ### Dark Caracal
 
 - **2026-08-27 / The Hacker News**
@@ -1336,6 +1388,12 @@ Generated: 2026-12-07 12:20:45 UTC
   - Summary: Storm-2570 is a ransomware affiliate that uses consistent post-compromise tools and techniques across deployments involving Qilin, DragonForce, Anubis, and BERT ransomware, and provides guidance to help defenders detect and disrupt this activity befo
 
 ### Dragonfly
+
+- **2026-12-11 / The Hacker News**
+  - Title: SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+  - URL: https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+  - Matched names: CASTLE
+  - Summary: A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new finding
 
 - **2026-11-20 / The Hacker News**
   - Title: China-Linked Hackers Exploit Critical VMware vCenter Zero-Day to Gain Admin Access and Steal Data
@@ -1573,6 +1631,14 @@ Generated: 2026-12-07 12:20:45 UTC
   - Matched names: Kairos
   - Summary: A U.S. government entity paid about $1 million to keep stolen files from being leaked, according to a new&nbsp;case study by Rakesh Krishnan for Ransom-ISAC, built on a leaked negotiation chat and the blockchain trail the payment left. The odd part: 
 
+### Kazu
+
+- **2026-12-14 / SecurityWeek**
+  - Title: Suspected Kazu Ransomware Operator Arrested in Morocco
+  - URL: https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco
+  - Matched names: Kazu
+  - Summary: Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .
+
 ### Ke3chang
 
 - **2026-08-25 / The Hacker News**
@@ -1708,6 +1774,12 @@ Generated: 2026-12-07 12:20:45 UTC
   - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 ### Play
+
+- **2026-12-12 / BleepingComputer**
+  - Title: EVE Online data breach exposes players' real-world identities
+  - URL: https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities
+  - Matched names: Play
+  - Summary: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
 
 - **2026-12-05 / BleepingComputer**
   - Title: CTM360: Fake Google Play and App Store pages push casino scams
@@ -2473,6 +2545,18 @@ Generated: 2026-12-07 12:20:45 UTC
 
 ### Turla
 
+- **2026-12-12 / The Hacker News**
+  - Title: Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+  - URL: https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+  - Matched names: Turla, WRAITH
+  - Summary: Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the co
+
+- **2026-12-11 / Microsoft Security Blog**
+  - Title: ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal
+  - Matched names: Secret Blizzard, WRAITH
+  - Summary: To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, la
+
 - **2026-11-10 / ESET WeLiveSecurity**
   - Title: Exchange for breakfast: Turla’s Cereal tricks are not for kids
   - URL: https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids
@@ -2668,6 +2752,12 @@ Generated: 2026-12-07 12:20:45 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-12-12 / The Hacker News**
+  - Title: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+  - URL: https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+  - Matched names: Thor
+  - Summary: A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offl
 
 - **2026-12-07 / The Hacker News**
   - Title: Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
