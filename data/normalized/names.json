@@ -2045,7 +2045,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]
@@ -2221,7 +2221,7 @@
   {
     "actor_id": "misp-708102cb-0bdd-4a3a-bc15-bcd3d15a7c7b",
     "confidence": "source-provided",
-    "name": "APT-Q-27,",
+    "name": "APT-Q-27",
     "name_type": "alias",
     "naming_org": "MISP Galaxy",
     "normalized_name": "apt q 27",
@@ -5899,7 +5899,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -5929,7 +5929,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -9054,7 +9054,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -12798,16 +12798,33 @@
     ]
   },
   {
-    "actor_id": "misp-54618130-55d3-4506-b62b-67f2dca12b04",
+    "actor_id": "mitre-g0142",
     "confidence": "source-provided",
     "name": "Confucious",
-    "name_type": "canonical",
+    "name_type": "alias",
     "naming_org": "MISP Galaxy",
     "normalized_name": "confucious",
     "source_id": "misp-galaxy",
     "source_urls": [
+      "https://attack.mitre.org/groups/G0142/",
       "https://blog.nsfocus.net/aptconfuciuspakistanibo/",
-      "https://medium.com/@knownsec404team/apt-k-47-mysterious-elephant-a-new-apt-organization-in-south-asia-5c66f954477"
+      "https://medium.com/@knownsec404team/apt-k-47-mysterious-elephant-a-new-apt-organization-in-south-asia-5c66f954477",
+      "https://www.trendmicro.com/en_us/research/18/b/deciphering-confucius-cyberespionage-operations.html"
+    ]
+  },
+  {
+    "actor_id": "mitre-g0142",
+    "confidence": "source-provided",
+    "name": "Confucius",
+    "name_type": "alias",
+    "naming_org": "MISP Galaxy",
+    "normalized_name": "confucius",
+    "source_id": "misp-galaxy",
+    "source_urls": [
+      "https://attack.mitre.org/groups/G0142/",
+      "https://blog.nsfocus.net/aptconfuciuspakistanibo/",
+      "https://medium.com/@knownsec404team/apt-k-47-mysterious-elephant-a-new-apt-organization-in-south-asia-5c66f954477",
+      "https://www.trendmicro.com/en_us/research/18/b/deciphering-confucius-cyberespionage-operations.html"
     ]
   },
   {
@@ -12832,6 +12849,21 @@
     "source_id": "mitre-attack",
     "source_urls": [
       "https://attack.mitre.org/groups/G0142/"
+    ]
+  },
+  {
+    "actor_id": "mitre-g0142",
+    "confidence": "source-provided",
+    "name": "Confucius APT",
+    "name_type": "alias",
+    "naming_org": "MISP Galaxy",
+    "normalized_name": "confucius apt",
+    "source_id": "misp-galaxy",
+    "source_urls": [
+      "https://attack.mitre.org/groups/G0142/",
+      "https://blog.nsfocus.net/aptconfuciuspakistanibo/",
+      "https://medium.com/@knownsec404team/apt-k-47-mysterious-elephant-a-new-apt-organization-in-south-asia-5c66f954477",
+      "https://www.trendmicro.com/en_us/research/18/b/deciphering-confucius-cyberespionage-operations.html"
     ]
   },
   {
@@ -16817,7 +16849,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]
@@ -18010,7 +18042,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -27955,7 +27987,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -28182,7 +28214,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -30169,7 +30201,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -32936,7 +32968,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -35451,7 +35483,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -37962,7 +37994,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]
@@ -38462,7 +38494,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]
@@ -40361,7 +40393,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -42316,7 +42348,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -45191,7 +45223,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]
@@ -46142,10 +46174,13 @@
     "source_id": "misp-galaxy",
     "source_urls": [
       "https://about.fb.com/news/2021/11/taking-action-against-hackers-in-pakistan-and-syria/",
+      "https://attack.mitre.org/groups/G1008/",
       "https://blog.malwarebytes.com/threat-intelligence/2021/12/sidecopy-apt-connecting-lures-to-victims-payloads-to-infrastructure/",
       "https://blog.talosintelligence.com/2021/07/sidecopy.html",
       "https://sebdraven.medium.com/copy-cat-of-apt-sidewinder-1893059ca68d",
+      "https://www.seqrite.com/blog/double-action-triple-infection-and-a-new-rat-sidecopys-persistent-targeting-of-indian-defence/",
       "https://www.seqrite.com/blog/operation-sidecopy/",
+      "https://www.seqrite.com/blog/sidecopys-multi-platform-onslaught-leveraging-winrar-zero-day-and-linux-variant-of-ares-rat/",
       "https://www.telsy.com/sidecopy-apt-from-windows-to-nix/"
     ]
   },
@@ -48637,7 +48672,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -48778,8 +48813,8 @@
     "normalized_name": "stealth mango and tangelo",
     "source_id": "misp-galaxy",
     "source_urls": [
-      "https://www.cfr.org/interactive/cyber-operations/stealth-mango-and-tangelo",
-      "https://www.lookout.com/blog/stealth-mango"
+      "https://www.cfr.org/cyber-operations/stealth-mango-and-tangelo",
+      "https://www.lookout.com/threat-intelligence/article/stealth-mango"
     ]
   },
   {
@@ -51545,7 +51580,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -53215,7 +53250,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -53794,7 +53829,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -56671,7 +56706,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -59968,7 +60003,7 @@
       "https://unit42.paloaltonetworks.com/stately-taurus-targets-philippines-government-cyberespionage/",
       "https://web-assets.esetstatic.com/wls/en/papers/white-papers/ceranakeeper.pdf",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.cfr.org/interactive/cyber-operations/mustang-panda",
+      "https://www.cfr.org/cyber-operations/mustang-panda",
       "https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-june-mustang-panda/",
       "https://www.darkreading.com/threat-intelligence/chinese-apt-bronze-president-spy-campaign-russian-military",
       "https://www.ibm.com/think/x-force/trapping-a-mustang-panda",
@@ -60874,7 +60909,7 @@
       "https://unit42.paloaltonetworks.com/threat-assessment-hangover-threat-group/",
       "https://unit42.paloaltonetworks.com/updated-backconfig-malware-targeting-government-and-military-organizations/",
       "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Cyber-Sicherheitslage/Analysen-und-Prognosen/Threat-Intelligence/Aktive_APT-Gruppen/aktive-apt-gruppen_node.html",
-      "https://www.crowdstrike.com/blog/viceroy-tiger-delivers-new-zero-day-exploit/index.html",
+      "https://www.crowdstrike.com/en-us/blog/viceroy-tiger-delivers-new-zero-day-exploit/",
       "https://www.netscout.com/blog/asert/donot-team-leverages-new-modular-malware-framework-south-asia",
       "https://www.pwc.com/gx/en/issues/cybersecurity/cyber-threat-intelligence/cyber-year-in-retrospect/yir-cyber-threats-report-download.pdf"
     ]

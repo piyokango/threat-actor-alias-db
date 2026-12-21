@@ -1,10 +1,10 @@
 # Recent activity candidate review
 
-Generated: 2026-12-14 18:09:24 UTC
+Generated: 2026-12-21 09:52:56 UTC
 
 ## Summary
 
-- Auto candidates: 535
+- Auto candidates: 550
 - Published items: 0
 - Rejected items: 0
 
@@ -229,6 +229,14 @@ Generated: 2026-12-14 18:09:24 UTC
   - Matched names: OceanLotus
   - Summary: A shift in operational pattern of the infamous Vietnam-aligned APT group
 
+### APT37
+
+- **2026-12-16 / The Hacker News**
+  - Title: New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data
+  - URL: https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html
+  - Matched names: Reaper
+  - Summary: A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. According
+
 ### APT38
 
 - **2026-07-30 / The Hacker News**
@@ -244,6 +252,18 @@ Generated: 2026-12-14 18:09:24 UTC
   - Summary: The North Korean threat actors behind the ClickFix-style campaigns that employ typosquatted Zoom and Microsoft Teams domains have been found to operate an active phishing kit to impersonate the videoconferencing platforms in social engineering campai
 
 ### APT41
+
+- **2026-12-18 / The Hacker News**
+  - Title: Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts
+  - URL: https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
+  - Matched names: LEAD
+  - Summary: Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the sys
+
+- **2026-12-15 / Microsoft Security Blog**
+  - Title: Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026
+  - URL: https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026
+  - Matched names: LEAD
+  - Summary: Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Over
 
 - **2026-12-14 / SecurityWeek**
   - Title: British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June
@@ -873,6 +893,12 @@ Generated: 2026-12-14 18:09:24 UTC
 
 ### BRONZE BUTLER
 
+- **2026-12-18 / The Hacker News**
+  - Title: Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
+  - URL: https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
+  - Matched names: Nian
+  - Summary: A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, 
+
 - **2026-12-14 / The Record**
   - Title: EU sanctions Iranian cyber unit over fridge sabotage attacks in France
   - URL: https://therecord.media/iran-cyberattacks-france-eu
@@ -1119,6 +1145,14 @@ Generated: 2026-12-14 18:09:24 UTC
   - Matched names: Nian
   - Summary: A teenager accused of belonging to the hacking group Scattered Spider has been extradited from Finland to face U.S. charges of conspiracy, computer intrusion, and fraud, the U.S. Department of Justice&nbsp;announced&nbsp;on July 1. Peter Stokes, 19, 
 
+### Booba Project
+
+- **2026-12-14 / Palo Alto Unit 42**
+  - Title: Booba Project: A New Extortion Group Targeting Healthcare
+  - URL: https://unit42.paloaltonetworks.com/booba-project-extortion
+  - Matched names: Booba Project
+  - Summary: Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .
+
 ### CURIUM
 
 - **2026-07-28 / The Hacker News**
@@ -1128,6 +1162,12 @@ Generated: 2026-12-14 18:09:24 UTC
   - Summary: The Iranian state-backed hacking group tracked as Nimbus Manticore (aka GalaxyGato, Mirage Kitten, Smoke Sandstorm, Subtle Snail, and UNC1549) has been attributed to a fresh set of attacks targeting entities across the Middle East, Africa, and South 
 
 ### Caramel Tsunami
+
+- **2026-12-17 / The Hacker News**
+  - Title: Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests
+  - URL: https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+  - Matched names: Candiru
+  - Summary: A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed th
 
 - **2026-10-17 / SecurityWeek**
   - Title: Israeli Ad Firm Doubled as Candiru’s Zero-Click Spyware Delivery Channel
@@ -1304,6 +1344,14 @@ Generated: 2026-12-14 18:09:24 UTC
   - URL: https://thehackernews.com/2026/07/north-korean-hackers-publish-108.html
   - Matched names: Contagious Interview
   - Summary: The North Korean threat actors linked to the Contagious Interview campaign have been observed publishing 108 unique packages and web browser extensions spanning npm, Packagist, Go, and Google Chrome as part of an ongoing activity referred to as Polin
+
+### Copy-Paste
+
+- **2026-12-15 / The Hacker News**
+  - Title: Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands
+  - URL: https://thehackernews.com/2026/12/citizen-developer-security-why-every.html
+  - Matched names: Copy-Paste
+  - Summary: TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in fi
 
 ### Cyber Av3ngers
 
@@ -1774,6 +1822,12 @@ Generated: 2026-12-14 18:09:24 UTC
   - Summary: The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, cred
 
 ### Play
+
+- **2026-12-16 / The Hacker News**
+  - Title: Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself
+  - URL: https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
+  - Matched names: Play
+  - Summary: Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agen
 
 - **2026-12-12 / BleepingComputer**
   - Title: EVE Online data breach exposes players' real-world identities
@@ -2505,6 +2559,12 @@ Generated: 2026-12-14 18:09:24 UTC
 
 ### TraderTraitor
 
+- **2026-12-21 / The Hacker News**
+  - Title: FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist
+  - URL: https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html
+  - Matched names: Jade Sleet, TraderTraitor, UNC4899
+  - Summary: The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) empl
+
 - **2026-11-02 / SecurityWeek**
   - Title: FBI Flags Over 600 Addresses Tied to North Korea’s Binance Heist
   - URL: https://www.securityweek.com/fbi-flags-over-600-addresses-tied-to-north-koreas-binance-heist
@@ -2691,6 +2751,12 @@ Generated: 2026-12-14 18:09:24 UTC
 
 ### UNC6671
 
+- **2026-12-15 / The Hacker News**
+  - Title: Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+  - URL: https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
+  - Matched names: ReDact
+  - Summary: Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository "plant credential-harvesting hooks in
+
 - **2026-08-07 / The Hacker News**
   - Title: UNC6671 Vishing Attacks Target Personal Phones to Steal SaaS Data
   - URL: https://thehackernews.com/2026/08/unc6671-vishing-attacks-target-personal.html
@@ -2752,6 +2818,30 @@ Generated: 2026-12-14 18:09:24 UTC
   - Summary: Two flaws in Cursor, an AI code editor, could let a single, ordinary-looking prompt break out of the editor's safety sandbox and run any command on a developer's computer. There is no click to fall for and no approval box to ignore. Cato AI Labs&nbsp
 
 ### VantaCore
+
+- **2026-12-20 / The Record**
+  - Title: Senate approves FISA renewal, sending it to Trump
+  - URL: https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump
+  - Matched names: Thor
+  - Summary: Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.
+
+- **2026-12-17 / The Hacker News**
+  - Title: AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical
+  - URL: https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html
+  - Matched names: Thor
+  - Summary: A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his o
+
+- **2026-12-17 / BleepingComputer**
+  - Title: Redis suffers security breach exposing customer database backups
+  - URL: https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups
+  - Matched names: Thor
+  - Summary: Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
+
+- **2026-12-15 / The Hacker News**
+  - Title: Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers
+  - URL: https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+  - Matched names: Thor
+  - Summary: Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also know
 
 - **2026-12-12 / The Hacker News**
   - Title: HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
@@ -3398,6 +3488,12 @@ Generated: 2026-12-14 18:09:24 UTC
   - Summary: The China-nexus cyber espionage group tracked as Armory Castle (previously UNC5221 or Warp Panda) exploited a newly disclosed security flaw in BeyondTrust Remote Support (formerly Bomgar) as a zero-day in late August 2026. The vulnerability, tracked 
 
 ### Watchdog
+
+- **2026-12-18 / The Record**
+  - Title: British tax agency was hacked and never told 8.5 million people their data was stolen
+  - URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims
+  - Matched names: Watchdog
+  - Summary: The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.
 
 - **2026-10-13 / The Hacker News**
   - Title: Xandr Fined a Record €8.6 Million for Relaying Grindr Data Revealing Sexual Orientation

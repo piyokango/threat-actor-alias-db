@@ -1,12 +1,12 @@
 # Threat Actor Alias DB update report
 
-Generated: 2026-12-14 18:09:26 UTC
+Generated: 2026-12-21 09:53:00 UTC
 
 ## Summary
 
-- Actors: 1121
-- Names: 3616
-- References: 4580
+- Actors: 1120
+- Names: 3618
+- References: 4582
 - Descriptions: 1253
 - Attribution rows: 568
 - Technique links: 4815
